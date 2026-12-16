@@ -190,7 +190,8 @@ export function buildGraph(network) {
 const vClass = (v) => (v.high_clearance ? "high" : "van");
 
 // ---------- the planner ----------
-// world: {messages, network, items, stock, vehicles}; exts: {id: extraction}; opts: {mode: "smart"|"fcfs", emergencies:Set}
+// world: {messages, network, items, stock, vehicles}; exts: {id: extraction}
+// opts.mode: "smart" (merge + rank), "ranked" (rank only, no duplicate merge) or "fcfs" (neither); opts.emergencies: Set of message ids
 export function plan(world, exts, opts = {}) {
   const mode = opts.mode || "smart";
   const emergencies = opts.emergencies || new Set();
@@ -212,7 +213,7 @@ export function plan(world, exts, opts = {}) {
     inc.score = priorityScore(inc);
   }
   // 2. order
-  if (mode === "smart") incidents.sort((a, b) => b.score - a.score || a.first_received.localeCompare(b.first_received));
+  if (mode !== "fcfs") incidents.sort((a, b) => b.score - a.score || a.first_received.localeCompare(b.first_received));
   else incidents.sort((a, b) => a.first_received.localeCompare(b.first_received));
   incidents.forEach((inc, i) => (inc.rank = i + 1));
 
@@ -364,4 +365,67 @@ export function scorePlan(p, incidentOf, labelUrgency) {
     wasted_items_on_duplicates: wasted,
     stops: stops.length,
   };
+}
+
+// ---------- checking a plan written by someone else (for example an LLM on its own) ----------
+// ext: {routes:[{vehicle_id, trips:[{load_at, stops:[{message_ids, node_id, items:{item:n}}]}]}]}
+// Replays it on the real roads, stock and shifts, and reports every rule it breaks.
+export function executePlan(world, exts, ext) {
+  const g = buildGraph(world.network);
+  const stock = clone(world.stock);
+  const items = Object.fromEntries(world.items.map((i) => [i.item_id, i]));
+  const start = toMin(PLAN_START);
+  const violations = [];
+  const covered = new Set();
+  const incidents = []; const routes = [];
+  for (const r of ext.routes || []) {
+    const v = world.vehicles.find((x) => x.vehicle_id === r.vehicle_id);
+    if (!v || v.status !== "available") { violations.push(`${r.vehicle_id}: vehicle not available`); continue; }
+    const cls = vClass(v);
+    let at = v.depot_id, clock = Math.max(start, toMin(v.available_from));
+    const trips = [];
+    for (const t of r.trips || []) {
+      const toDepot = g.time(cls, at, t.load_at);
+      if (!isFinite(toDepot)) { violations.push(`${v.vehicle_id}: cannot reach ${t.load_at}`); continue; }
+      const trip = { depot: t.load_at, from: at, kg: 0, l: 0, stops: [], depart: clock };
+      clock += toDepot + LOAD_MIN; at = t.load_at;
+      for (const s of t.stops || []) {
+        const leg = g.time(cls, at, s.node_id);
+        if (!isFinite(leg)) { violations.push(`${v.vehicle_id}: no road for a ${cls === "van" ? "panel van" : "4×4"} to ${s.node_id}`); continue; }
+        const got = {};
+        for (const [it, n] of Object.entries(s.items || {})) {
+          const have = stock[t.load_at]?.[it] || 0;
+          if (have < n) violations.push(`${v.vehicle_id}: ${t.load_at} has only ${have} ${it}, plan takes ${n}`);
+          const take = Math.min(have, n); if (take > 0) { stock[t.load_at][it] -= take; got[it] = take; }
+          trip.kg += (items[it]?.weight_kg || 0) * take; trip.l += (items[it]?.volume_l || 0) * take;
+        }
+        clock += leg; at = s.node_id;
+        if (clock + SERVICE_MIN + g.time(cls, at, v.depot_id) > toMin(v.available_to)) violations.push(`${v.vehicle_id}: back after the shift ends`);
+        const id = `X${incidents.length + 1}`;
+        const msgs = (s.message_ids || []).filter((m) => exts[m]);
+        msgs.forEach((m) => covered.add(m));
+        incidents.push({ id, messages: msgs.map((m) => ({ id: m })), quantities: got, arrive: clock, location: { node_id: s.node_id } });
+        trip.stops.push({ inc: id, node: s.node_id, items: got, arrive: clock });
+        clock += SERVICE_MIN;
+      }
+      if (trip.kg > v.capacity_kg || trip.l > v.capacity_l) violations.push(`${v.vehicle_id}: trip over capacity (${Math.round(trip.kg)} kg)`);
+      if (trip.stops.length) trips.push({ ...trip, back: clock + g.time(cls, at, v.depot_id), path: [] });
+    }
+    routes.push({ vehicle: v, cls, trips, busy_min: trips.length ? trips[trips.length - 1].back - trips[0].depart : 0 });
+  }
+  // messages the plan left out still count as incidents waiting
+  for (const m of world.messages) if (!covered.has(m.id) && exts[m.id]) {
+    const e = normalizeExtraction(exts[m.id]);
+    const inc = { id: `U${m.id}`, messages: [{ id: m.id }], needs: e.needs, vulnerable: e.vulnerable, people_total: e.people_total, explicit_quantities: e.explicit_quantities, arrive: null, location: e.location };
+    inc.quantities = quantitiesFor(inc, world.items);
+    if (!e.location.node_id || !depotsReach(g, world, e.location.node_id)) inc.unroutable = true;
+    incidents.push(inc);
+  }
+  return { mode: "external", incidents, routes, start, violations };
+}
+const depotsReach = (g, world, node) => world.network.nodes.filter((n) => n.type === "depot").some((d) => isFinite(g.time("high", d.node_id, node)));
+
+// the planner's own output, in the same format an outside planner would use
+export function toPlanJson(p) {
+  return { routes: p.routes.filter((r) => r.trips.length).map((r) => ({ vehicle_id: r.vehicle.vehicle_id, trips: r.trips.map((t) => ({ load_at: t.depot, stops: t.stops.map((s) => ({ message_ids: p.incidents.find((i) => i.id === s.inc).messages.map((m) => m.id), node_id: s.node, items: s.items })) })) })) };
 }

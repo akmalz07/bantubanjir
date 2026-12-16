@@ -460,9 +460,9 @@ function renderResults() {
   const varietyRow = (name, a, b) => `<tr><td>${name}</td><td class="num">${a.n}</td><td class="num">${pct(a.overall)}</td><td class="num">${pct(a.place)}</td><td class="num">${pct(a.people)}</td><td class="num">${pct(a.needs)}</td><td class="num">${pct(a.urgency)}</td><td class="num muted">${pct(b.overall)}</td></tr>`;
   const c = r.cmp;
   const cmpRow = (label, k, better = "lower") => {
-    const a = c.smart[k], b = c.fcfs[k];
-    const win = better === "lower" ? a < b : a > b;
-    return `<tr><td>${label}</td><td class="num ${win ? "good" : a === b ? "" : "bad"}">${a}</td><td class="num">${b}</td></tr>`;
+    const a = c.smart[k], b = c.fcfs[k], m = c.ranked[k];
+    const win = better === "lower" ? a < Math.min(b, m) : a > Math.max(b, m);
+    return `<tr><td>${label}</td><td class="num ${win ? "good" : ""}">${a}</td><td class="num">${m}</td><td class="num">${b}</td></tr>`;
   };
   $("#results").innerHTML = `
   <div class="panel"><div class="panel-head"><h2>Tracker targets</h2><span class="muted">Saved Claude run, 50 labelled messages. Re-run any time with <code>node scripts/evaluate.mjs</code></span></div>
@@ -477,14 +477,16 @@ function renderResults() {
     <p>Caught <strong>${r.dup.caught} of ${r.dup.true_pairs}</strong> duplicate pairs (${pct(r.dup.recall)}), with ${r.dup.false_pairs.length} wrong merges. Of ${r.dup.hard_negative_pairs} hard negatives (other families in the same kampung), ${r.dup.hard_negatives_merged.length} were merged by mistake. The 50 messages become ${fullPlanCount()} incidents.</p></div>
   <div class="panel"><div class="panel-head"><h2>Life-threatening cases</h2></div>
     <p>${r.life.messages} messages about ${r.life.incidents} incidents. Ranked low: <strong>${r.life.ranked_low.length}</strong>. All of them sit in the top ${r.life.worst_rank} of the queue, and each goes to the rescue referral list for a person to pass on.</p></div>
-  <div class="panel"><div class="panel-head"><h2>Against first come, first served</h2><span class="muted">Same vehicles, stock and roads. One planning round at 12:45.</span></div>
-    <table><tr><th>Measure</th><th class="num">BantuBanjir</th><th class="num">First come, first served</th></tr>
+  <div class="panel"><div class="panel-head"><h2>Where the gain comes from</h2><span class="muted">Same vehicles, stock and roads. One planning round at 12:45.</span></div>
+    <table><tr><th>Measure</th><th class="num">BantuBanjir (merge + rank + plan)</th><th class="num">Rank only, no merging</th><th class="num">First come, first served</th></tr>
     ${cmpRow("Urgency-weighted average wait (min)", "weighted_avg_wait_min")}
     ${cmpRow("Average wait, critical and high incidents (min)", "avg_urgent_wait_min")}
     ${cmpRow("Critical and high incidents reached today (of " + c.smart.urgent_total + ")", "urgent_served", "higher")}
     ${cmpRow("Items sent twice to the same incident", "wasted_items_on_duplicates")}
     ${cmpRow("Stops driven", "stops")}
     ${cmpRow("Vehicle minutes", "vehicle_minutes")}</table>
+    <p><strong>What the middle column shows:</strong> ranking by urgency without merging duplicates is no better than first come, first served. Urgent families are reported several times, so their duplicates jump the queue too and use up ${c.ranked.wasted_items_on_duplicates} items and van time. The gain comes from merging and ranking together.</p>
+    <p class="small muted">Not yet tested: an LLM planning everything on its own, with no optimiser. <code>scripts/run_llm_planner.mjs</code> asks Claude for the whole plan, replays it on the real roads, stock and shifts, lists every rule it breaks, and scores it the same way. It needs an API key, so it has not been run yet.</p>
     <p class="small muted">An incident not reached today is counted as waiting until 08:00 the next morning. Weights: critical 8, high 4, medium 2, low 1. First come, first served treats every message as its own job, so duplicate reports use up stock and van time.</p></div>`;
   $("#results").dataset.done = "1";
 }

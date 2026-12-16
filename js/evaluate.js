@@ -88,7 +88,8 @@ export function compareWithFcfs(world, labels, exts) {
   const { incidentOf, labelUrgency } = truthMaps(labels);
   const smart = plan(world, exts, { mode: "smart" });
   const fcfs = plan(world, exts, { mode: "fcfs" });
-  return { smart: scorePlan(smart, incidentOf, labelUrgency), fcfs: scorePlan(fcfs, incidentOf, labelUrgency), smartPlan: smart, fcfsPlan: fcfs };
+  const ranked = plan(world, exts, { mode: "ranked" });
+  return { smart: scorePlan(smart, incidentOf, labelUrgency), fcfs: scorePlan(fcfs, incidentOf, labelUrgency), ranked: scorePlan(ranked, incidentOf, labelUrgency), smartPlan: smart, fcfsPlan: fcfs };
 }
 
 export function fullReport(world, labels, exts) {
@@ -102,7 +103,7 @@ export function fullReport(world, labels, exts) {
     { name: "Life-threatening cases ranked low", target: "0", value: life.ranked_low.length, pass: life.ranked_low.length === 0, fmt: "int" },
     { name: "Weighted wait vs first come, first served", target: "shorter", value: `${cmp.smart.weighted_avg_wait_min} vs ${cmp.fcfs.weighted_avg_wait_min} min`, pass: cmp.smart.weighted_avg_wait_min < cmp.fcfs.weighted_avg_wait_min, fmt: "text" },
   ];
-  return { extraction, dup, life, cmp: { smart: cmp.smart, fcfs: cmp.fcfs }, targets };
+  return { extraction, dup, life, cmp: { smart: cmp.smart, fcfs: cmp.fcfs, ranked: cmp.ranked }, targets };
 }
 
 export { NON_STOCK };

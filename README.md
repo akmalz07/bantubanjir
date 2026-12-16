@@ -39,6 +39,8 @@ On the 50 labelled messages, using the saved Claude run (`node scripts/evaluate.
 
 Against first come, first served with the same vehicles, stock and roads, BantuBanjir reaches 12 of 15 critical and high incidents today (against 10), sends nothing twice to the same family (against 22 duplicate items), and drives 16 stops instead of 21.
 
+Taking the pieces apart shows where the gain comes from. Ranking by urgency *without* merging duplicates does no better than first come, first served (504 min weighted wait, 9 of 15 urgent incidents reached, 45 items sent twice), because an urgent family reported three times takes three places near the top. Merging and ranking together is what helps.
+
 An offline word list with keyword rules, with no LLM, scores 87.5% on the dialect messages, against 94.1% for Claude.
 
 ### Read these numbers with care
@@ -57,6 +59,10 @@ The demo is a static site, so there is no server to hide an API key on. Instead:
 - **Live Claude is optional and uses the visitor's own key.** In Loghat Mode, a visitor can paste their own Anthropic API key. The page then calls the Claude API directly from their browser. The key is kept in that tab's memory only: it is not saved, not logged, and not sent anywhere except `api.anthropic.com`. No key is stored in this repository.
 - The model's answer is constrained to a JSON schema (`SCHEMA` in `js/llm.js`), so a malformed reply cannot break the planner. If the live call fails, the page falls back to the offline reading and says so.
 
+### LLM alone vs LLM plus optimiser
+
+The tracker asks for a test of the LLM planning everything on its own. `scripts/run_llm_planner.mjs` gives Claude the raw messages, stock, vehicles and road table, asks for the whole plan, then replays that plan on the real roads, stock and shifts (`executePlan` in `js/engine.js`), lists every rule it breaks (wrong road for a van, stock it doesn't have, over capacity, back after the shift), and scores it the same way as the optimiser. **It has not been run yet**, because it needs an API key.
+
 ## Run it locally
 
 No build step. Any static file server works:
@@ -73,12 +79,13 @@ node scripts/evaluate.mjs                 # the saved Claude run
 node scripts/evaluate.mjs my_run.json     # any other run
 ```
 
-Re-run the extraction through the API with your own key (not yet run; costs a little):
+Re-run the extraction through the API, or test the LLM planning alone, with your own key (neither has been run yet; each costs a little):
 
 ```bash
 npm install @anthropic-ai/sdk
 ANTHROPIC_API_KEY=... node scripts/run_llm.mjs claude-opus-5-5 > my_run.json
 node scripts/evaluate.mjs my_run.json
+ANTHROPIC_API_KEY=... node scripts/run_llm_planner.mjs
 ```
 
 ## How it works
@@ -124,4 +131,5 @@ Simulated text requests only. No rescue dispatch, no real victim data, no automa
 - Native speaker review of the dialect messages, then re-score.
 - A fresh, held-out set of messages to test the duplicate rules honestly.
 - Re-plan as messages arrive instead of one round.
-- Compare the LLM alone against the LLM plus the optimiser, and record a short demo video.
+- Run `scripts/run_llm_planner.mjs` to compare the LLM alone against the LLM plus the optimiser.
+- Record a short demo video.

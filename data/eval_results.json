@@ -548,6 +548,17 @@
    "vehicle_minutes": 2152,
    "wasted_items_on_duplicates": 22,
    "stops": 21
+  },
+  "ranked": {
+   "incidents_needing_delivery": 24,
+   "served": 14,
+   "urgent_total": 15,
+   "urgent_served": 9,
+   "weighted_avg_wait_min": 504,
+   "avg_urgent_wait_min": 528,
+   "vehicle_minutes": 2377,
+   "wasted_items_on_duplicates": 45,
+   "stops": 21
   }
  },
  "targets": [
