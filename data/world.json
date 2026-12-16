@@ -1,0 +1,1484 @@
+{
+ "messages": [
+  {
+   "id": "R001",
+   "received_at": "2026-12-20T06:05:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S001",
+   "text": "Assalamualaikum, ambo dok Kg Tok Sira, Tumpat. Aye doh masuk ghumoh paras pinggang. Kawe 5 oghe, ado budok kecik duo. Make doh abih, tulong hanta beghah nga aye minum."
+  },
+  {
+   "id": "R002",
+   "received_at": "2026-12-20T06:14:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S002",
+   "text": "Tulong!! Ayoh ambo tuo doh, 78 tahun, dok ateh bumbung ghumoh. Aye naik lagi. Dio tok leh beghenang. Kg Lubuk Tembus, ghumoh cat biru dekat surau."
+  },
+  {
+   "id": "R003",
+   "received_at": "2026-12-20T06:22:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S003",
+   "text": "Kawe sekeluargo 6 oghe dok Kg Padang Lembu. Tok kawe sakik kaki tok leh jale. Doh duo aghi takdok make. Mitok tulong hanta make nga selimut."
+  },
+  {
+   "id": "R004",
+   "received_at": "2026-12-20T06:31:00+08:00",
+   "channel": "sms",
+   "sender_id": "S004",
+   "text": "Salam. Saya di PPS SK Gong Pasir, Kuala Terengganu. Sekarang ada lebih kurang 40 mangsa di sini. Kami perlukan air minuman, tuala wanita dan lampin bayi saiz M. Terima kasih."
+  },
+  {
+   "id": "R005",
+   "received_at": "2026-12-20T06:36:00+08:00",
+   "channel": "facebook",
+   "sender_id": "S005",
+   "text": "Ado ore tuo dok ateh bumbung kat Lubuk Tembus, ghumoh biru sebeloh surau. Aye deghah sungguh. Sapo-sapo tulong cepat!!"
+  },
+  {
+   "id": "R006",
+   "received_at": "2026-12-20T06:44:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S006",
+   "text": "Kamik 8 oghang kak Kampung Alur Lembah, Besut. Ayer dok surut lagi. Beras abih, susu budok pong dok ade doh. Tulong mung."
+  },
+  {
+   "id": "R007",
+   "received_at": "2026-12-20T06:52:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S007",
+   "text": "Surau Paya Merbau lening ade 12 oghang tumpang, termasuk 3 orang tue. Kamik nok makang, ayer minung, nga selimuk."
+  },
+  {
+   "id": "R008",
+   "received_at": "2026-12-20T07:01:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S008",
+   "text": "Hi, my parents kat Kg Pulau Rambai, KB. Rumah dah naik air separas lutut. Dua orang je, both warga emas. Ubat darah tinggi ayah dah habis. Boleh tolong hantar?"
+  },
+  {
+   "id": "R009",
+   "received_at": "2026-12-20T07:10:00+08:00",
+   "channel": "hotline_transcript",
+   "sender_id": "S009",
+   "text": "Tulong! Bini ambo sarat mengandung, doh sakik nok beranok. Jale kluar doh putuh aye. Kg Getah Merah, Tanah Merah."
+  },
+  {
+   "id": "R010",
+   "received_at": "2026-12-20T07:18:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S010",
+   "text": "Rumoh aku kak Tasik Sireh, Marang, ayer masuk paras peha. Kamik 4 oghang. Dop ade ape-ape nok makang doh dari semalang."
+  },
+  {
+   "id": "R011",
+   "received_at": "2026-12-20T07:25:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S011",
+   "text": "Assalamualaikum, saya anak di KL. Keluarga saya 6 orang terkandas di Kampung Padang Lembu, Pasir Mas. Nenek saya tak boleh berjalan. Mereka tiada makanan sejak 2 hari. Tolong bantu."
+  },
+  {
+   "id": "R012",
+   "received_at": "2026-12-20T07:33:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S012",
+   "text": "Ambo dok Padang Lembu jugok, hujung kampung dekat bendang. Kawe 3 oghe jah. Nok mitok aye minum nga lilin."
+  },
+  {
+   "id": "R013",
+   "received_at": "2026-12-20T07:41:00+08:00",
+   "channel": "sms",
+   "sender_id": "S013",
+   "text": "Jalang masuk Tanjung Seri putuh, kamik 20 lebih oghang terkandah kak balai raya. Ade budok kecik nga oghang tue. Nok makang nga ubak."
+  },
+  {
+   "id": "R014",
+   "received_at": "2026-12-20T07:50:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S014",
+   "text": "Anok aku baru 3 bulang, susu formula abih doh. Lampin pong tinggal sikit. Kampung Sura Lama, Dungun."
+  },
+  {
+   "id": "R015",
+   "received_at": "2026-12-20T07:58:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S015",
+   "text": "Kg Nipah Hulu aye mulo naik. Kawe 7 oghe, belum masuk ghumoh lagi tapi takut malam ni. Mitok make sikit nga ubak nyamok."
+  },
+  {
+   "id": "R016",
+   "received_at": "2026-12-20T08:06:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S016",
+   "text": "Kakok ambo kat Getah Merah nok beranok, laki dio kato aye doh tutup jale. Kawe takut sungguh, tulong!"
+  },
+  {
+   "id": "R017",
+   "received_at": "2026-12-20T08:14:00+08:00",
+   "channel": "facebook",
+   "sender_id": "S017",
+   "text": "Assalamualaikum. Rumah kami di Kampung Pantai Seri, Bachok dinaiki air paras buku lali. Seramai 5 orang. Kami masih ada makanan untuk hari ini, tapi perlukan air bersih esok."
+  },
+  {
+   "id": "R018",
+   "received_at": "2026-12-20T08:22:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S018",
+   "text": "Kamik 9 oghang kak Air Puteh Lama, Kemaman. Ayer naik cepak gile. Ade sorang pakcik kencing manis, ubak insulin die tinggal sikit."
+  },
+  {
+   "id": "R019",
+   "received_at": "2026-12-20T08:30:00+08:00",
+   "channel": "sms",
+   "sender_id": "S019",
+   "text": "Tok imang surau Paya Merbau mintok tulong: 12 oghang tidok kak surau, makang dok cukup, selimuk dop ade."
+  },
+  {
+   "id": "R020",
+   "received_at": "2026-12-20T08:38:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S020",
+   "text": "Anok ambo umur 4 tahun demam panah, doh tigo aghi. Aye keliling ghumoh tok leh kluar. Kg Tebing Tinggi, Kuala Krai. Tulong cepat."
+  },
+  {
+   "id": "R021",
+   "received_at": "2026-12-20T08:46:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S021",
+   "text": "Seluruh Kampung Gong Kemuning kak Besut terputuh. Lebih kurang 30 oghang, belum ade bantuang sampai lagi. Makang nga ayer minung paling penting."
+  },
+  {
+   "id": "R022",
+   "received_at": "2026-12-20T08:54:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S022",
+   "text": "Kawe dok Pauh Limo, Machang. Aye tok tinggi sangat, paras lutut. 4 oghe. Nok mitok selimut nga baju keghing kalu ado."
+  },
+  {
+   "id": "R023",
+   "received_at": "2026-12-20T09:02:00+08:00",
+   "channel": "facebook",
+   "sender_id": "S023",
+   "text": "Saya dari Kampung Bendang Kering, Rantau Panjang. Kami 10 orang dalam 2 keluarga. Air sudah paras dada di jalan utama, kereta tak boleh lalu. Perlu makanan kering, air dan susu bayi."
+  },
+  {
+   "id": "R024",
+   "received_at": "2026-12-20T09:10:00+08:00",
+   "channel": "facebook",
+   "sender_id": "S024",
+   "text": "Ghumoh Mak Som kat Padang Lembu, 6 oghe dale tu, tok dio tok leh jale. Doh lamo tokdok make."
+  },
+  {
+   "id": "R025",
+   "received_at": "2026-12-20T09:18:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S025",
+   "text": "Aku kak PPS Gong Pasir jugok, nok royak tilang nga bantal dok cukup, ramai budok tido atah lantai."
+  },
+  {
+   "id": "R026",
+   "received_at": "2026-12-20T09:26:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S026",
+   "text": "Ambo nok royak, ghumoh sebeloh ambo ado ore OKU dok sore, kerusi roda. Aye naik doh paras pinggang. Kg Pulau Rambai."
+  },
+  {
+   "id": "R027",
+   "received_at": "2026-12-20T09:34:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S027",
+   "text": "Kamik 6 oghang, rumoh kak Sura Lama dekak sekoloh. Ayer bersih dop ade, paip pong mati."
+  },
+  {
+   "id": "R028",
+   "received_at": "2026-12-20T09:42:00+08:00",
+   "channel": "hotline_transcript",
+   "sender_id": "S028",
+   "text": "Tolong, ibu saya pesakit dialisis di Kampung Pauh Lima, Machang. Dia sepatutnya buat dialisis semalam tapi jalan ke hospital ditutup air. Sekarang dia sesak nafas."
+  },
+  {
+   "id": "R029",
+   "received_at": "2026-12-20T09:50:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S029",
+   "text": "Rumoh aku kak hujung Tanjung Seri, tepi sungai. Kamik 3 beranok, dok leh kelua. Beras ade lagi sikit, tapi gas abih doh."
+  },
+  {
+   "id": "R030",
+   "received_at": "2026-12-20T09:58:00+08:00",
+   "channel": "sms",
+   "sender_id": "S030",
+   "text": "Tolong hantar makanan ke rumah kami dekat masjid, air sudah naik. Ada 7 orang termasuk bayi."
+  },
+  {
+   "id": "R031",
+   "received_at": "2026-12-20T10:06:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S031",
+   "text": "Kakak aku kak Sura Lama, anok die 3 bulang, susu abih doh. Tulong hantar susu nga pampers."
+  },
+  {
+   "id": "R032",
+   "received_at": "2026-12-20T10:14:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S032",
+   "text": "Ambo Pak Mat, Tok Sira. Kawe 2 laki bini jah, ore tuo. Aye paras lutut, buleh taha lagi, tapi ubak batuk tokdok."
+  },
+  {
+   "id": "R033",
+   "received_at": "2026-12-20T10:22:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S033",
+   "text": "Asrama budok sekoloh kak Durian Mentega, 25 oghang pelajar nga 2 warden terkandah. Makang tinggal untuk sehari je."
+  },
+  {
+   "id": "R034",
+   "received_at": "2026-12-20T10:30:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S034",
+   "text": "Kawe 5 oghe kat Getah Merah. Aye doh masuk dapur. Mitok beghah, aye minum nga ubak demam utk budok."
+  },
+  {
+   "id": "R035",
+   "received_at": "2026-12-20T10:38:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S035",
+   "text": "Aye naik paras dado doh!! Kawe 4 oghe, anok duo kecik lagi. Ghumoh takdok tingkat ateh. Kg Bendang Keghing, Rantau Panjang. Tulong!!"
+  },
+  {
+   "id": "R036",
+   "received_at": "2026-12-20T10:46:00+08:00",
+   "channel": "sms",
+   "sender_id": "S036",
+   "text": "Pakcik aku duduk sorang kak Alur Lembah, dok jawab telefon dari pagi. Rumoh die rendoh. Risau sunggoh."
+  },
+  {
+   "id": "R037",
+   "received_at": "2026-12-20T10:54:00+08:00",
+   "channel": "facebook",
+   "sender_id": "S037",
+   "text": "Gong Kemuning belum ade sape sampai lagi. Lebih 30 oghang lapo. Budok-budok nangih nok makang."
+  },
+  {
+   "id": "R038",
+   "received_at": "2026-12-20T11:02:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S038",
+   "text": "Saya sukarelawan di Kuala Krai. Di PPS Dewan Orang Ramai Tebing Tinggi ada 55 mangsa, kekurangan selimut (perlu 30 helai) dan pek kebersihan."
+  },
+  {
+   "id": "R039",
+   "received_at": "2026-12-20T11:10:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S039",
+   "text": "Kawe Kg Nipah Hulu tadi, 7 oghe. Loni aye doh masuk ghumoh paras pinggang. Ore tuo ado sore, tulong cepat sikit."
+  },
+  {
+   "id": "R040",
+   "received_at": "2026-12-20T11:18:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S040",
+   "text": "Mak cik Nab kat Pauh Limo tu kena cuci daghoh, doh terlepah sekali. Dio sesak napah doh. Tulong bawok gi hospital."
+  },
+  {
+   "id": "R041",
+   "received_at": "2026-12-20T11:26:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S041",
+   "text": "Aku nga bini kak Air Puteh Lama, rumoh tinggi sikit. Ok lagi, cume nok mintok ayer minung nga lilin."
+  },
+  {
+   "id": "R042",
+   "received_at": "2026-12-20T11:34:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S042",
+   "text": "Urgent: group of 15 at Masjid Kg Tok Sira, Tumpat. Food ok tapi takde air minuman langsung. Ada 2 baby."
+  },
+  {
+   "id": "R043",
+   "received_at": "2026-12-20T11:42:00+08:00",
+   "channel": "hotline_transcript",
+   "sender_id": "S043",
+   "text": "Mak ambo terlantar ateh katil, tok leh bangun. Aye doh sampai paras katil. Ambo sore tok larat angkat. Lubuk Tembus, Kuala Krai."
+  },
+  {
+   "id": "R044",
+   "received_at": "2026-12-20T11:50:00+08:00",
+   "channel": "sms",
+   "sender_id": "S044",
+   "text": "Kamik dari Kampung Tanjung Seri jugok, kak balai raya. 22 oghang semue lening. Ubak demam nga ubak cirit-birit perlu."
+  },
+  {
+   "id": "R045",
+   "received_at": "2026-12-20T11:58:00+08:00",
+   "channel": "sms",
+   "sender_id": "S045",
+   "text": "Penghulu Mukim: Kampung Gong Kemuning, Besut terputus hubungan sejak pagi. Anggaran 32 penduduk. Keperluan segera: makanan, air minuman, lampin bayi."
+  },
+  {
+   "id": "R046",
+   "received_at": "2026-12-20T12:06:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S046",
+   "text": "Ghumoh kawe tepi pantai Pantai Seri, ombok nga aye sungai naik serentok. 6 oghe, ado ore tuo nga budok. Make ado lagi tapi aye minum tokdok."
+  },
+  {
+   "id": "R047",
+   "received_at": "2026-12-20T12:14:00+08:00",
+   "channel": "facebook",
+   "sender_id": "S047",
+   "text": "Tulong! Ade kereta tersangkut kak jambatang Sura Lama, ade oghang dalang! Ayer deras!"
+  },
+  {
+   "id": "R048",
+   "received_at": "2026-12-20T12:22:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S048",
+   "text": "Saya warden asrama di Durian Mentega, Kuala Terengganu. 27 orang termasuk saya terkandas. Bekalan makanan cukup untuk hari ini sahaja. Mohon bantuan makanan dan air."
+  },
+  {
+   "id": "R049",
+   "received_at": "2026-12-20T12:30:00+08:00",
+   "channel": "sms",
+   "sender_id": "S049",
+   "text": "Assalamualaikum, nak tanya bila bantuan akan sampai ke Kampung Pauh Lima? Rumah kami tak naik air tapi jalan keluar tenggelam. 3 orang."
+  },
+  {
+   "id": "R050",
+   "received_at": "2026-12-20T12:38:00+08:00",
+   "channel": "whatsapp",
+   "sender_id": "S050",
+   "text": "Kawe ni oghe Kelate tapi dok Besut, Kg Gong Kemuning. Ghumoh kawe 4 oghe, nok susu budok nga lampin."
+  }
+ ],
+ "network": {
+  "nodes": [
+   {
+    "node_id": "DEP-KB",
+    "type": "depot",
+    "name": "Gudang Bantuan Kota Bharu (simulated)",
+    "state": "Kelantan",
+    "district": "Kota Bharu",
+    "lat": 6.11,
+    "lon": 102.25
+   },
+   {
+    "node_id": "DEP-KK",
+    "type": "depot",
+    "name": "Gudang Bantuan Kuala Krai (simulated)",
+    "state": "Kelantan",
+    "district": "Kuala Krai",
+    "lat": 5.54,
+    "lon": 102.205
+   },
+   {
+    "node_id": "DEP-KT",
+    "type": "depot",
+    "name": "Gudang Bantuan Kuala Terengganu (simulated)",
+    "state": "Terengganu",
+    "district": "Kuala Terengganu",
+    "lat": 5.315,
+    "lon": 103.12
+   },
+   {
+    "node_id": "DEP-DG",
+    "type": "depot",
+    "name": "Gudang Bantuan Dungun (simulated)",
+    "state": "Terengganu",
+    "district": "Dungun",
+    "lat": 4.77,
+    "lon": 103.405
+   },
+   {
+    "node_id": "T-KOTABHARU",
+    "type": "town",
+    "name": "Kota Bharu",
+    "state": "Kelantan",
+    "district": "Kota Bharu",
+    "lat": 6.125,
+    "lon": 102.238
+   },
+   {
+    "node_id": "T-TUMPAT",
+    "type": "town",
+    "name": "Tumpat",
+    "state": "Kelantan",
+    "district": "Tumpat",
+    "lat": 6.198,
+    "lon": 102.171
+   },
+   {
+    "node_id": "T-PASIRMAS",
+    "type": "town",
+    "name": "Pasir Mas",
+    "state": "Kelantan",
+    "district": "Pasir Mas",
+    "lat": 6.049,
+    "lon": 102.14
+   },
+   {
+    "node_id": "T-RANTAUPANJANG",
+    "type": "town",
+    "name": "Rantau Panjang",
+    "state": "Kelantan",
+    "district": "Pasir Mas",
+    "lat": 6.004,
+    "lon": 101.976
+   },
+   {
+    "node_id": "T-TANAHMERAH",
+    "type": "town",
+    "name": "Tanah Merah",
+    "state": "Kelantan",
+    "district": "Tanah Merah",
+    "lat": 5.808,
+    "lon": 102.147
+   },
+   {
+    "node_id": "T-MACHANG",
+    "type": "town",
+    "name": "Machang",
+    "state": "Kelantan",
+    "district": "Machang",
+    "lat": 5.766,
+    "lon": 102.215
+   },
+   {
+    "node_id": "T-KUALAKRAI",
+    "type": "town",
+    "name": "Kuala Krai",
+    "state": "Kelantan",
+    "district": "Kuala Krai",
+    "lat": 5.531,
+    "lon": 102.199
+   },
+   {
+    "node_id": "T-BACHOK",
+    "type": "town",
+    "name": "Bachok",
+    "state": "Kelantan",
+    "district": "Bachok",
+    "lat": 6.066,
+    "lon": 102.396
+   },
+   {
+    "node_id": "T-PASIRPUTEH",
+    "type": "town",
+    "name": "Pasir Puteh",
+    "state": "Kelantan",
+    "district": "Pasir Puteh",
+    "lat": 5.835,
+    "lon": 102.403
+   },
+   {
+    "node_id": "T-JERTEH",
+    "type": "town",
+    "name": "Jerteh",
+    "state": "Terengganu",
+    "district": "Besut",
+    "lat": 5.737,
+    "lon": 102.493
+   },
+   {
+    "node_id": "T-PERMAISURI",
+    "type": "town",
+    "name": "Bandar Permaisuri",
+    "state": "Terengganu",
+    "district": "Setiu",
+    "lat": 5.517,
+    "lon": 102.744
+   },
+   {
+    "node_id": "T-KUALATERENGGANU",
+    "type": "town",
+    "name": "Kuala Terengganu",
+    "state": "Terengganu",
+    "district": "Kuala Terengganu",
+    "lat": 5.329,
+    "lon": 103.137
+   },
+   {
+    "node_id": "T-MARANG",
+    "type": "town",
+    "name": "Marang",
+    "state": "Terengganu",
+    "district": "Marang",
+    "lat": 5.206,
+    "lon": 103.206
+   },
+   {
+    "node_id": "T-KUALABERANG",
+    "type": "town",
+    "name": "Kuala Berang",
+    "state": "Terengganu",
+    "district": "Hulu Terengganu",
+    "lat": 5.071,
+    "lon": 103.01
+   },
+   {
+    "node_id": "T-DUNGUN",
+    "type": "town",
+    "name": "Dungun",
+    "state": "Terengganu",
+    "district": "Dungun",
+    "lat": 4.758,
+    "lon": 103.418
+   },
+   {
+    "node_id": "T-CHUKAI",
+    "type": "town",
+    "name": "Chukai",
+    "state": "Terengganu",
+    "district": "Kemaman",
+    "lat": 4.233,
+    "lon": 103.42
+   },
+   {
+    "node_id": "KG-TOKSIRA",
+    "type": "kampung",
+    "name": "Kampung Tok Sira",
+    "state": "Kelantan",
+    "district": "Tumpat",
+    "lat": 6.215,
+    "lon": 102.15
+   },
+   {
+    "node_id": "KG-PULAURAMBAI",
+    "type": "kampung",
+    "name": "Kampung Pulau Rambai",
+    "state": "Kelantan",
+    "district": "Kota Bharu",
+    "lat": 6.14,
+    "lon": 102.205
+   },
+   {
+    "node_id": "KG-PADANGLEMBU",
+    "type": "kampung",
+    "name": "Kampung Padang Lembu",
+    "state": "Kelantan",
+    "district": "Pasir Mas",
+    "lat": 6.065,
+    "lon": 102.105
+   },
+   {
+    "node_id": "KG-BENDANGKERING",
+    "type": "kampung",
+    "name": "Kampung Bendang Kering",
+    "state": "Kelantan",
+    "district": "Pasir Mas",
+    "lat": 6.015,
+    "lon": 102.01
+   },
+   {
+    "node_id": "KG-GETAHMERAH",
+    "type": "kampung",
+    "name": "Kampung Getah Merah",
+    "state": "Kelantan",
+    "district": "Tanah Merah",
+    "lat": 5.79,
+    "lon": 102.175
+   },
+   {
+    "node_id": "KG-PAUHLIMA",
+    "type": "kampung",
+    "name": "Kampung Pauh Lima",
+    "state": "Kelantan",
+    "district": "Machang",
+    "lat": 5.745,
+    "lon": 102.24
+   },
+   {
+    "node_id": "KG-LUBUKTEMBUS",
+    "type": "kampung",
+    "name": "Kampung Lubuk Tembus",
+    "state": "Kelantan",
+    "district": "Kuala Krai",
+    "lat": 5.505,
+    "lon": 102.18
+   },
+   {
+    "node_id": "KG-TEBINGTINGGI",
+    "type": "kampung",
+    "name": "Kampung Tebing Tinggi",
+    "state": "Kelantan",
+    "district": "Kuala Krai",
+    "lat": 5.555,
+    "lon": 102.225
+   },
+   {
+    "node_id": "KG-NIPAHHULU",
+    "type": "kampung",
+    "name": "Kampung Nipah Hulu",
+    "state": "Kelantan",
+    "district": "Pasir Puteh",
+    "lat": 5.815,
+    "lon": 102.38
+   },
+   {
+    "node_id": "KG-PANTAISERI",
+    "type": "kampung",
+    "name": "Kampung Pantai Seri",
+    "state": "Kelantan",
+    "district": "Bachok",
+    "lat": 6.075,
+    "lon": 102.42
+   },
+   {
+    "node_id": "KG-ALURLEMBAH",
+    "type": "kampung",
+    "name": "Kampung Alur Lembah",
+    "state": "Terengganu",
+    "district": "Besut",
+    "lat": 5.76,
+    "lon": 102.52
+   },
+   {
+    "node_id": "KG-GONGKEMUNING",
+    "type": "kampung",
+    "name": "Kampung Gong Kemuning",
+    "state": "Terengganu",
+    "district": "Besut",
+    "lat": 5.71,
+    "lon": 102.47
+   },
+   {
+    "node_id": "KG-PAYAMERBAU",
+    "type": "kampung",
+    "name": "Kampung Paya Merbau",
+    "state": "Terengganu",
+    "district": "Setiu",
+    "lat": 5.535,
+    "lon": 102.77
+   },
+   {
+    "node_id": "KG-GONGPASIR",
+    "type": "kampung",
+    "name": "Kampung Gong Pasir",
+    "state": "Terengganu",
+    "district": "Kuala Terengganu",
+    "lat": 5.345,
+    "lon": 103.105
+   },
+   {
+    "node_id": "KG-DURIANMENTEGA",
+    "type": "kampung",
+    "name": "Kampung Durian Mentega",
+    "state": "Terengganu",
+    "district": "Kuala Terengganu",
+    "lat": 5.3,
+    "lon": 103.09
+   },
+   {
+    "node_id": "KG-TASIKSIREH",
+    "type": "kampung",
+    "name": "Kampung Tasik Sireh",
+    "state": "Terengganu",
+    "district": "Marang",
+    "lat": 5.19,
+    "lon": 103.18
+   },
+   {
+    "node_id": "KG-TANJUNGSERI",
+    "type": "kampung",
+    "name": "Kampung Tanjung Seri",
+    "state": "Terengganu",
+    "district": "Hulu Terengganu",
+    "lat": 5.09,
+    "lon": 102.985
+   },
+   {
+    "node_id": "KG-SURALAMA",
+    "type": "kampung",
+    "name": "Kampung Sura Lama",
+    "state": "Terengganu",
+    "district": "Dungun",
+    "lat": 4.775,
+    "lon": 103.395
+   },
+   {
+    "node_id": "KG-AIRPUTEHLAMA",
+    "type": "kampung",
+    "name": "Kampung Air Puteh Lama",
+    "state": "Terengganu",
+    "district": "Kemaman",
+    "lat": 4.25,
+    "lon": 103.395
+   }
+  ],
+  "edges": [
+   {
+    "id": "E01",
+    "from": "DEP-KB",
+    "to": "T-KOTABHARU",
+    "road_class": "urban",
+    "distance_km": 2.8,
+    "dry_minutes": 6,
+    "status": "open",
+    "current_minutes": 6,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E02",
+    "from": "DEP-KK",
+    "to": "T-KUALAKRAI",
+    "road_class": "urban",
+    "distance_km": 1.6,
+    "dry_minutes": 3,
+    "status": "open",
+    "current_minutes": 3,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E03",
+    "from": "DEP-KT",
+    "to": "T-KUALATERENGGANU",
+    "road_class": "urban",
+    "distance_km": 3.2,
+    "dry_minutes": 6,
+    "status": "open",
+    "current_minutes": 6,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E04",
+    "from": "DEP-DG",
+    "to": "T-DUNGUN",
+    "road_class": "urban",
+    "distance_km": 2.6,
+    "dry_minutes": 5,
+    "status": "open",
+    "current_minutes": 5,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E05",
+    "from": "T-KOTABHARU",
+    "to": "T-TUMPAT",
+    "road_class": "federal",
+    "distance_km": 14.3,
+    "dry_minutes": 14,
+    "status": "open",
+    "current_minutes": 14,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E06",
+    "from": "T-KOTABHARU",
+    "to": "T-PASIRMAS",
+    "road_class": "federal",
+    "distance_km": 17.9,
+    "dry_minutes": 18,
+    "status": "open",
+    "current_minutes": 18,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E07",
+    "from": "T-TUMPAT",
+    "to": "T-PASIRMAS",
+    "road_class": "state",
+    "distance_km": 22.0,
+    "dry_minutes": 29,
+    "status": "flooded_shallow",
+    "current_minutes": 59,
+    "passable_by": "high_clearance_only",
+    "note": "low stretch near paddy fields"
+   },
+   {
+    "id": "E08",
+    "from": "T-PASIRMAS",
+    "to": "T-RANTAUPANJANG",
+    "road_class": "federal",
+    "distance_km": 24.5,
+    "dry_minutes": 24,
+    "status": "closed",
+    "current_minutes": null,
+    "passable_by": "none_boat_only",
+    "note": "deep water on main road (see R023)"
+   },
+   {
+    "id": "E09",
+    "from": "T-PASIRMAS",
+    "to": "T-TANAHMERAH",
+    "road_class": "federal",
+    "distance_km": 34.9,
+    "dry_minutes": 35,
+    "status": "open",
+    "current_minutes": 35,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E10",
+    "from": "T-KOTABHARU",
+    "to": "T-MACHANG",
+    "road_class": "federal",
+    "distance_km": 52.0,
+    "dry_minutes": 52,
+    "status": "open",
+    "current_minutes": 52,
+    "passable_by": "all",
+    "note": "via Ketereh"
+   },
+   {
+    "id": "E11",
+    "from": "T-TANAHMERAH",
+    "to": "T-MACHANG",
+    "road_class": "state",
+    "distance_km": 11.5,
+    "dry_minutes": 15,
+    "status": "open",
+    "current_minutes": 15,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E12",
+    "from": "T-MACHANG",
+    "to": "T-KUALAKRAI",
+    "road_class": "federal",
+    "distance_km": 34.0,
+    "dry_minutes": 34,
+    "status": "flooded_shallow",
+    "current_minutes": 68,
+    "passable_by": "high_clearance_only",
+    "note": ""
+   },
+   {
+    "id": "E13",
+    "from": "T-KOTABHARU",
+    "to": "T-BACHOK",
+    "road_class": "state",
+    "distance_km": 24.3,
+    "dry_minutes": 32,
+    "status": "open",
+    "current_minutes": 32,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E14",
+    "from": "T-BACHOK",
+    "to": "T-PASIRPUTEH",
+    "road_class": "state",
+    "distance_km": 33.4,
+    "dry_minutes": 45,
+    "status": "open",
+    "current_minutes": 45,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E15",
+    "from": "T-MACHANG",
+    "to": "T-PASIRPUTEH",
+    "road_class": "state",
+    "distance_km": 28.8,
+    "dry_minutes": 38,
+    "status": "open",
+    "current_minutes": 38,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E16",
+    "from": "T-PASIRPUTEH",
+    "to": "T-JERTEH",
+    "road_class": "federal",
+    "distance_km": 19.2,
+    "dry_minutes": 19,
+    "status": "open",
+    "current_minutes": 19,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E17",
+    "from": "T-JERTEH",
+    "to": "T-PERMAISURI",
+    "road_class": "federal",
+    "distance_km": 48.1,
+    "dry_minutes": 48,
+    "status": "open",
+    "current_minutes": 48,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E18",
+    "from": "T-PERMAISURI",
+    "to": "T-KUALATERENGGANU",
+    "road_class": "federal",
+    "distance_km": 62.7,
+    "dry_minutes": 63,
+    "status": "open",
+    "current_minutes": 63,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E19",
+    "from": "T-KUALATERENGGANU",
+    "to": "T-MARANG",
+    "road_class": "federal",
+    "distance_km": 20.4,
+    "dry_minutes": 20,
+    "status": "open",
+    "current_minutes": 20,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E20",
+    "from": "T-KUALATERENGGANU",
+    "to": "T-KUALABERANG",
+    "road_class": "state",
+    "distance_km": 41.5,
+    "dry_minutes": 55,
+    "status": "open",
+    "current_minutes": 55,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E21",
+    "from": "T-MARANG",
+    "to": "T-DUNGUN",
+    "road_class": "federal",
+    "distance_km": 71.6,
+    "dry_minutes": 72,
+    "status": "open",
+    "current_minutes": 72,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E22",
+    "from": "T-DUNGUN",
+    "to": "T-CHUKAI",
+    "road_class": "federal",
+    "distance_km": 75.9,
+    "dry_minutes": 76,
+    "status": "flooded_shallow",
+    "current_minutes": 152,
+    "passable_by": "high_clearance_only",
+    "note": ""
+   },
+   {
+    "id": "E23",
+    "from": "KG-TOKSIRA",
+    "to": "T-TUMPAT",
+    "road_class": "kampung",
+    "distance_km": 3.9,
+    "dry_minutes": 9,
+    "status": "flooded_shallow",
+    "current_minutes": 19,
+    "passable_by": "high_clearance_only",
+    "note": ""
+   },
+   {
+    "id": "E24",
+    "from": "KG-PULAURAMBAI",
+    "to": "T-KOTABHARU",
+    "road_class": "kampung",
+    "distance_km": 5.2,
+    "dry_minutes": 12,
+    "status": "flooded_shallow",
+    "current_minutes": 25,
+    "passable_by": "high_clearance_only",
+    "note": ""
+   },
+   {
+    "id": "E25",
+    "from": "KG-PADANGLEMBU",
+    "to": "T-PASIRMAS",
+    "road_class": "kampung",
+    "distance_km": 5.5,
+    "dry_minutes": 13,
+    "status": "flooded_shallow",
+    "current_minutes": 26,
+    "passable_by": "high_clearance_only",
+    "note": ""
+   },
+   {
+    "id": "E26",
+    "from": "KG-BENDANGKERING",
+    "to": "T-RANTAUPANJANG",
+    "road_class": "kampung",
+    "distance_km": 5.1,
+    "dry_minutes": 12,
+    "status": "open",
+    "current_minutes": 12,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E27",
+    "from": "KG-BENDANGKERING",
+    "to": "T-PASIRMAS",
+    "road_class": "kampung",
+    "distance_km": 19.3,
+    "dry_minutes": 46,
+    "status": "flooded_shallow",
+    "current_minutes": 93,
+    "passable_by": "high_clearance_only",
+    "note": "only way in while the federal road is closed"
+   },
+   {
+    "id": "E28",
+    "from": "KG-GETAHMERAH",
+    "to": "T-TANAHMERAH",
+    "road_class": "kampung",
+    "distance_km": 4.8,
+    "dry_minutes": 12,
+    "status": "closed",
+    "current_minutes": null,
+    "passable_by": "none_boat_only",
+    "note": "road cut (see R009)"
+   },
+   {
+    "id": "E29",
+    "from": "KG-GETAHMERAH",
+    "to": "T-MACHANG",
+    "road_class": "kampung",
+    "distance_km": 6.7,
+    "dry_minutes": 16,
+    "status": "flooded_shallow",
+    "current_minutes": 32,
+    "passable_by": "high_clearance_only",
+    "note": "back road"
+   },
+   {
+    "id": "E30",
+    "from": "KG-PAUHLIMA",
+    "to": "T-MACHANG",
+    "road_class": "kampung",
+    "distance_km": 4.7,
+    "dry_minutes": 11,
+    "status": "flooded_shallow",
+    "current_minutes": 23,
+    "passable_by": "high_clearance_only",
+    "note": "exit road under water (see R049)"
+   },
+   {
+    "id": "E31",
+    "from": "KG-LUBUKTEMBUS",
+    "to": "T-KUALAKRAI",
+    "road_class": "kampung",
+    "distance_km": 4.6,
+    "dry_minutes": 11,
+    "status": "closed",
+    "current_minutes": null,
+    "passable_by": "none_boat_only",
+    "note": "fast current, boat only"
+   },
+   {
+    "id": "E32",
+    "from": "KG-TEBINGTINGGI",
+    "to": "T-KUALAKRAI",
+    "road_class": "kampung",
+    "distance_km": 5.1,
+    "dry_minutes": 12,
+    "status": "flooded_shallow",
+    "current_minutes": 24,
+    "passable_by": "high_clearance_only",
+    "note": ""
+   },
+   {
+    "id": "E33",
+    "from": "KG-NIPAHHULU",
+    "to": "T-PASIRPUTEH",
+    "road_class": "kampung",
+    "distance_km": 4.4,
+    "dry_minutes": 11,
+    "status": "open",
+    "current_minutes": 11,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E34",
+    "from": "KG-PANTAISERI",
+    "to": "T-BACHOK",
+    "road_class": "kampung",
+    "distance_km": 3.7,
+    "dry_minutes": 9,
+    "status": "open",
+    "current_minutes": 9,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E35",
+    "from": "KG-ALURLEMBAH",
+    "to": "T-JERTEH",
+    "road_class": "kampung",
+    "distance_km": 5.1,
+    "dry_minutes": 12,
+    "status": "open",
+    "current_minutes": 12,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E36",
+    "from": "KG-GONGKEMUNING",
+    "to": "T-JERTEH",
+    "road_class": "kampung",
+    "distance_km": 5.1,
+    "dry_minutes": 12,
+    "status": "flooded_shallow",
+    "current_minutes": 24,
+    "passable_by": "high_clearance_only",
+    "note": ""
+   },
+   {
+    "id": "E37",
+    "from": "KG-PAYAMERBAU",
+    "to": "T-PERMAISURI",
+    "road_class": "kampung",
+    "distance_km": 4.6,
+    "dry_minutes": 11,
+    "status": "open",
+    "current_minutes": 11,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E38",
+    "from": "KG-GONGPASIR",
+    "to": "T-KUALATERENGGANU",
+    "road_class": "kampung",
+    "distance_km": 5.2,
+    "dry_minutes": 12,
+    "status": "open",
+    "current_minutes": 12,
+    "passable_by": "all",
+    "note": ""
+   },
+   {
+    "id": "E39",
+    "from": "KG-DURIANMENTEGA",
+    "to": "T-KUALATERENGGANU",
+    "road_class": "kampung",
+    "distance_km": 8.0,
+    "dry_minutes": 19,
+    "status": "flooded_shallow",
+    "current_minutes": 38,
+    "passable_by": "high_clearance_only",
+    "note": ""
+   },
+   {
+    "id": "E40",
+    "from": "KG-TASIKSIREH",
+    "to": "T-MARANG",
+    "road_class": "kampung",
+    "distance_km": 4.4,
+    "dry_minutes": 11,
+    "status": "flooded_shallow",
+    "current_minutes": 21,
+    "passable_by": "high_clearance_only",
+    "note": ""
+   },
+   {
+    "id": "E41",
+    "from": "KG-TANJUNGSERI",
+    "to": "T-KUALABERANG",
+    "road_class": "kampung",
+    "distance_km": 4.5,
+    "dry_minutes": 11,
+    "status": "closed",
+    "current_minutes": null,
+    "passable_by": "none_boat_only",
+    "note": "access road cut (see R013)"
+   },
+   {
+    "id": "E42",
+    "from": "KG-SURALAMA",
+    "to": "T-DUNGUN",
+    "road_class": "kampung",
+    "distance_km": 4.1,
+    "dry_minutes": 10,
+    "status": "flooded_shallow",
+    "current_minutes": 20,
+    "passable_by": "high_clearance_only",
+    "note": "bridge with strong current (see R047)"
+   },
+   {
+    "id": "E43",
+    "from": "KG-AIRPUTEHLAMA",
+    "to": "T-CHUKAI",
+    "road_class": "kampung",
+    "distance_km": 4.4,
+    "dry_minutes": 11,
+    "status": "flooded_shallow",
+    "current_minutes": 21,
+    "passable_by": "high_clearance_only",
+    "note": ""
+   }
+  ],
+  "non_stock_needs": {
+   "rescue_referral": "Life-threatening: refer to rescue authorities (simulated, no real dispatch)",
+   "special_medical": "Specialist medicine such as insulin or dialysis: refer to clinic or hospital"
+  },
+  "assumptions": {
+   "road_factor": 1.3,
+   "speed_kmh": {
+    "urban": 30,
+    "federal": 60,
+    "state": 45,
+    "kampung": 25
+   },
+   "flood_slowdown": 2.0
+  }
+ },
+ "items": [
+  {
+   "item_id": "food_pack",
+   "name_ms": "Pek makanan sedia makan",
+   "name_en": "Ready-to-eat food pack",
+   "unit": "1 person, 1 day",
+   "weight_kg": 1.5,
+   "volume_l": 3.0,
+   "default_rule": "people"
+  },
+  {
+   "item_id": "water_5l",
+   "name_ms": "Air minuman 5 liter",
+   "name_en": "Drinking water 5 L",
+   "unit": "bottle",
+   "weight_kg": 5.2,
+   "volume_l": 6.0,
+   "default_rule": "people"
+  },
+  {
+   "item_id": "baby_milk",
+   "name_ms": "Susu formula bayi",
+   "name_en": "Infant formula",
+   "unit": "tin 900 g",
+   "weight_kg": 1.1,
+   "volume_l": 2.0,
+   "default_rule": "infants"
+  },
+  {
+   "item_id": "diapers",
+   "name_ms": "Lampin pakai buang",
+   "name_en": "Disposable diapers",
+   "unit": "pack of 30",
+   "weight_kg": 1.2,
+   "volume_l": 8.0,
+   "default_rule": "infants"
+  },
+  {
+   "item_id": "blanket",
+   "name_ms": "Selimut",
+   "name_en": "Blanket",
+   "unit": "piece",
+   "weight_kg": 1.0,
+   "volume_l": 5.0,
+   "default_rule": "people"
+  },
+  {
+   "item_id": "clothing_pack",
+   "name_ms": "Pek pakaian kering",
+   "name_en": "Dry clothing pack",
+   "unit": "1 person",
+   "weight_kg": 1.5,
+   "volume_l": 6.0,
+   "default_rule": "people"
+  },
+  {
+   "item_id": "sleeping_mat",
+   "name_ms": "Tikar / tilam nipis",
+   "name_en": "Sleeping mat",
+   "unit": "piece",
+   "weight_kg": 2.0,
+   "volume_l": 20.0,
+   "default_rule": "people"
+  },
+  {
+   "item_id": "hygiene_kit",
+   "name_ms": "Kit kebersihan",
+   "name_en": "Hygiene kit (incl. sanitary pads, mosquito coil)",
+   "unit": "1 household (5 people)",
+   "weight_kg": 2.0,
+   "volume_l": 6.0,
+   "default_rule": "households"
+  },
+  {
+   "item_id": "medical_kit",
+   "name_ms": "Kit ubat asas",
+   "name_en": "Basic medicine kit (fever, cough, diarrhoea, BP top-up)",
+   "unit": "1 household",
+   "weight_kg": 1.5,
+   "volume_l": 4.0,
+   "default_rule": "households"
+  },
+  {
+   "item_id": "candle_torch",
+   "name_ms": "Lilin dan lampu suluh",
+   "name_en": "Candles and torch",
+   "unit": "1 household",
+   "weight_kg": 0.5,
+   "volume_l": 1.0,
+   "default_rule": "households"
+  }
+ ],
+ "stock": {
+  "DEP-KB": {
+   "food_pack": 40,
+   "water_5l": 60,
+   "baby_milk": 1,
+   "diapers": 1,
+   "blanket": 25,
+   "clothing_pack": 10,
+   "sleeping_mat": 0,
+   "hygiene_kit": 12,
+   "medical_kit": 3,
+   "candle_torch": 6
+  },
+  "DEP-KK": {
+   "food_pack": 20,
+   "water_5l": 20,
+   "baby_milk": 0,
+   "diapers": 0,
+   "blanket": 10,
+   "clothing_pack": 0,
+   "sleeping_mat": 0,
+   "hygiene_kit": 6,
+   "medical_kit": 2,
+   "candle_torch": 3
+  },
+  "DEP-KT": {
+   "food_pack": 90,
+   "water_5l": 100,
+   "baby_milk": 2,
+   "diapers": 5,
+   "blanket": 15,
+   "clothing_pack": 5,
+   "sleeping_mat": 10,
+   "hygiene_kit": 10,
+   "medical_kit": 3,
+   "candle_torch": 4
+  },
+  "DEP-DG": {
+   "food_pack": 20,
+   "water_5l": 30,
+   "baby_milk": 1,
+   "diapers": 2,
+   "blanket": 0,
+   "clothing_pack": 0,
+   "sleeping_mat": 0,
+   "hygiene_kit": 3,
+   "medical_kit": 1,
+   "candle_torch": 2
+  }
+ },
+ "vehicles": [
+  {
+   "vehicle_id": "V01",
+   "type": "panel_van",
+   "depot_id": "DEP-KB",
+   "capacity_kg": 1000.0,
+   "capacity_l": 6000.0,
+   "high_clearance": false,
+   "available_from": "07:00",
+   "available_to": "19:00",
+   "status": "available"
+  },
+  {
+   "vehicle_id": "V02",
+   "type": "pickup_4x4",
+   "depot_id": "DEP-KB",
+   "capacity_kg": 700.0,
+   "capacity_l": 3000.0,
+   "high_clearance": true,
+   "available_from": "07:00",
+   "available_to": "19:00",
+   "status": "available"
+  },
+  {
+   "vehicle_id": "V03",
+   "type": "lorry_3t",
+   "depot_id": "DEP-KB",
+   "capacity_kg": 3000.0,
+   "capacity_l": 15000.0,
+   "high_clearance": true,
+   "available_from": "08:00",
+   "available_to": "18:00",
+   "status": "available"
+  },
+  {
+   "vehicle_id": "V04",
+   "type": "pickup_4x4",
+   "depot_id": "DEP-KK",
+   "capacity_kg": 700.0,
+   "capacity_l": 3000.0,
+   "high_clearance": true,
+   "available_from": "07:00",
+   "available_to": "19:00",
+   "status": "available"
+  },
+  {
+   "vehicle_id": "V05",
+   "type": "panel_van",
+   "depot_id": "DEP-KK",
+   "capacity_kg": 1000.0,
+   "capacity_l": 6000.0,
+   "high_clearance": false,
+   "available_from": "07:00",
+   "available_to": "19:00",
+   "status": "available"
+  },
+  {
+   "vehicle_id": "V06",
+   "type": "lorry_3t",
+   "depot_id": "DEP-KT",
+   "capacity_kg": 3000.0,
+   "capacity_l": 15000.0,
+   "high_clearance": true,
+   "available_from": "08:00",
+   "available_to": "18:00",
+   "status": "available"
+  },
+  {
+   "vehicle_id": "V07",
+   "type": "panel_van",
+   "depot_id": "DEP-KT",
+   "capacity_kg": 1000.0,
+   "capacity_l": 6000.0,
+   "high_clearance": false,
+   "available_from": "07:00",
+   "available_to": "19:00",
+   "status": "available"
+  },
+  {
+   "vehicle_id": "V08",
+   "type": "pickup_4x4",
+   "depot_id": "DEP-DG",
+   "capacity_kg": 700.0,
+   "capacity_l": 3000.0,
+   "high_clearance": true,
+   "available_from": "07:00",
+   "available_to": "19:00",
+   "status": "available"
+  },
+  {
+   "vehicle_id": "V09",
+   "type": "panel_van",
+   "depot_id": "DEP-DG",
+   "capacity_kg": 1000.0,
+   "capacity_l": 6000.0,
+   "high_clearance": false,
+   "available_from": "07:00",
+   "available_to": "19:00",
+   "status": "maintenance"
+  }
+ ]
+}

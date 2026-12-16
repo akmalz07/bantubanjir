@@ -1,0 +1,2174 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "how": "Saved run. Claude (Opus 5.5, inside a Claude Code session on 16 Dec 2026) read only each message text and the place list and filled the same fields, following the same rules as the prompt in js/llm.js. It was not sent through the API, so live runs may differ. The same model family helped write the dataset, so treat these scores as optimistic until a fresh run with a different model is done.",
+  "prompt_version": "v1"
+ },
+ "extractions": [
+  {
+   "id": "R001",
+   "standard_malay": "Assalamualaikum, saya tinggal di Kg Tok Sira, Tumpat. Air sudah masuk rumah paras pinggang. Kami 5 orang, ada dua budak kecil. Makanan sudah habis, tolong hantar beras dan air minum.",
+   "location": {
+    "node_id": "KG-TOKSIRA",
+    "place": "Kampung Tok Sira",
+    "district": "Tumpat",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 5,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 2,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack",
+    "water_5l"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "Waist-high water inside the house, food gone, two small children.",
+   "dialect_terms": [
+    [
+     "ambo",
+     "saya"
+    ],
+    [
+     "aye",
+     "air"
+    ],
+    [
+     "ghumoh",
+     "rumah"
+    ],
+    [
+     "kawe",
+     "kami"
+    ],
+    [
+     "oghe",
+     "orang"
+    ],
+    [
+     "beghah",
+     "beras"
+    ],
+    [
+     "nga",
+     "dan"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R002",
+   "standard_malay": "Tolong!! Ayah saya sudah tua, 78 tahun, di atas bumbung rumah. Air naik lagi. Dia tidak boleh berenang. Kg Lubuk Tembus, rumah cat biru dekat surau.",
+   "location": {
+    "node_id": "KG-LUBUKTEMBUS",
+    "place": "Kampung Lubuk Tembus",
+    "district": "Kuala Krai",
+    "landmark": "rumah cat biru dekat surau"
+   },
+   "site": "house",
+   "situation": "on_roof",
+   "people_total": 1,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 1,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "rescue_referral"
+   ],
+   "explicit_quantities": {},
+   "urgency": "critical",
+   "life_threatening": true,
+   "urgency_reason": "Elderly man on a roof, water rising, cannot swim.",
+   "dialect_terms": [
+    [
+     "ayoh",
+     "ayah"
+    ],
+    [
+     "tuo",
+     "tua"
+    ],
+    [
+     "ateh",
+     "atas"
+    ],
+    [
+     "dio",
+     "dia"
+    ],
+    [
+     "tok leh",
+     "tidak boleh"
+    ],
+    [
+     "beghenang",
+     "berenang"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R003",
+   "standard_malay": "Kami sekeluarga 6 orang di Kg Padang Lembu. Nenek saya sakit kaki, tidak boleh berjalan. Sudah dua hari tiada makanan. Minta tolong hantar makanan dan selimut.",
+   "location": {
+    "node_id": "KG-PADANGLEMBU",
+    "place": "Kampung Padang Lembu",
+    "district": "Pasir Mas",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 6,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 1,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 1,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack",
+    "blanket"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "No food for two days; grandmother cannot walk.",
+   "dialect_terms": [
+    [
+     "sekeluargo",
+     "sekeluarga"
+    ],
+    [
+     "tok",
+     "nenek"
+    ],
+    [
+     "sakik",
+     "sakit"
+    ],
+    [
+     "jale",
+     "jalan"
+    ],
+    [
+     "aghi",
+     "hari"
+    ],
+    [
+     "takdok",
+     "tiada"
+    ],
+    [
+     "mitok",
+     "minta"
+    ]
+   ],
+   "ambiguities": [
+    "District inferred from the kampung name."
+   ]
+  },
+  {
+   "id": "R004",
+   "standard_malay": "Salam. Saya di PPS SK Gong Pasir, Kuala Terengganu. Sekarang ada lebih kurang 40 mangsa di sini. Kami perlukan air minuman, tuala wanita dan lampin bayi saiz M. Terima kasih.",
+   "location": {
+    "node_id": "KG-GONGPASIR",
+    "place": "Kampung Gong Pasir",
+    "district": "Kuala Terengganu",
+    "landmark": "PPS SK Gong Pasir"
+   },
+   "site": "relief_centre",
+   "situation": "none",
+   "people_total": 40,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "water_5l",
+    "hygiene_kit",
+    "diapers"
+   ],
+   "explicit_quantities": {},
+   "urgency": "medium",
+   "life_threatening": false,
+   "urgency_reason": "Already at a relief centre; basic supplies short.",
+   "dialect_terms": [],
+   "ambiguities": [
+    "'Lebih kurang 40' is approximate.",
+    "Number of babies not given."
+   ]
+  },
+  {
+   "id": "R005",
+   "standard_malay": "Ada orang tua di atas bumbung di Lubuk Tembus, rumah biru sebelah surau. Arus air sangat deras. Sesiapa tolong cepat!!",
+   "location": {
+    "node_id": "KG-LUBUKTEMBUS",
+    "place": "Kampung Lubuk Tembus",
+    "district": "Kuala Krai",
+    "landmark": "rumah biru sebelah surau"
+   },
+   "site": "house",
+   "situation": "on_roof",
+   "people_total": 1,
+   "people_stated": false,
+   "vulnerable": {
+    "elderly": 1,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "rescue_referral"
+   ],
+   "explicit_quantities": {},
+   "urgency": "critical",
+   "life_threatening": true,
+   "urgency_reason": "Elderly person on a roof in a strong current.",
+   "dialect_terms": [
+    [
+     "ore",
+     "orang"
+    ],
+    [
+     "sebeloh",
+     "sebelah"
+    ],
+    [
+     "deghah",
+     "deras"
+    ],
+    [
+     "sapo-sapo",
+     "sesiapa"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R006",
+   "standard_malay": "Kami 8 orang di Kampung Alur Lembah, Besut. Air belum surut lagi. Beras habis, susu budak pun sudah tiada. Tolonglah.",
+   "location": {
+    "node_id": "KG-ALURLEMBAH",
+    "place": "Kampung Alur Lembah",
+    "district": "Besut",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 8,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 1,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack",
+    "baby_milk"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "Rice and child's milk finished, water not receding.",
+   "dialect_terms": [
+    [
+     "kamik",
+     "kami"
+    ],
+    [
+     "oghang",
+     "orang"
+    ],
+    [
+     "kak",
+     "di"
+    ],
+    [
+     "dok",
+     "tidak / belum"
+    ],
+    [
+     "pong",
+     "pun"
+    ],
+    [
+     "mung",
+     "awak"
+    ]
+   ],
+   "ambiguities": [
+    "'Susu budok' may mean formula for a baby or milk for an older child; assumed one infant."
+   ]
+  },
+  {
+   "id": "R007",
+   "standard_malay": "Surau Paya Merbau sekarang ada 12 orang menumpang, termasuk 3 orang tua. Kami mahu makanan, air minuman dan selimut.",
+   "location": {
+    "node_id": "KG-PAYAMERBAU",
+    "place": "Kampung Paya Merbau",
+    "district": "Setiu",
+    "landmark": null
+   },
+   "site": "surau",
+   "situation": "none",
+   "people_total": 12,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 3,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack",
+    "water_5l",
+    "blanket"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "12 sheltering at a surau with 3 elderly; needs food, water, blankets.",
+   "dialect_terms": [
+    [
+     "lening",
+     "sekarang"
+    ],
+    [
+     "tue",
+     "tua"
+    ],
+    [
+     "makang",
+     "makan"
+    ],
+    [
+     "minung",
+     "minum"
+    ],
+    [
+     "selimuk",
+     "selimut"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R008",
+   "standard_malay": "Hai, ibu bapa saya di Kg Pulau Rambai, Kota Bharu. Rumah sudah dinaiki air separas lutut. Dua orang sahaja, kedua-duanya warga emas. Ubat darah tinggi ayah sudah habis. Boleh tolong hantar?",
+   "location": {
+    "node_id": "KG-PULAURAMBAI",
+    "place": "Kampung Pulau Rambai",
+    "district": "Kota Bharu",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 2,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 2,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 1
+   },
+   "needs": [
+    "medical_kit"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "Two elderly people, knee-high water, blood pressure medicine finished.",
+   "dialect_terms": [
+    [
+     "KB",
+     "Kota Bharu"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R009",
+   "standard_malay": "Tolong! Isteri saya sarat mengandung, sudah sakit hendak bersalin. Jalan keluar sudah putus dinaiki air. Kg Getah Merah, Tanah Merah.",
+   "location": {
+    "node_id": "KG-GETAHMERAH",
+    "place": "Kampung Getah Merah",
+    "district": "Tanah Merah",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "labour",
+   "people_total": 2,
+   "people_stated": false,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 1,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "rescue_referral"
+   ],
+   "explicit_quantities": {},
+   "urgency": "critical",
+   "life_threatening": true,
+   "urgency_reason": "Woman in labour, road out cut by water.",
+   "dialect_terms": [
+    [
+     "bini",
+     "isteri"
+    ],
+    [
+     "sakik",
+     "sakit"
+    ],
+    [
+     "nok",
+     "hendak"
+    ],
+    [
+     "beranok",
+     "bersalin"
+    ],
+    [
+     "putuh",
+     "putus"
+    ]
+   ],
+   "ambiguities": [
+    "Head count not given; at least the caller and his wife."
+   ]
+  },
+  {
+   "id": "R010",
+   "standard_malay": "Rumah saya di Tasik Sireh, Marang, air masuk paras peha. Kami 4 orang. Tiada apa-apa hendak dimakan sejak semalam.",
+   "location": {
+    "node_id": "KG-TASIKSIREH",
+    "place": "Kampung Tasik Sireh",
+    "district": "Marang",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 4,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "Thigh-high water in the house, no food since yesterday.",
+   "dialect_terms": [
+    [
+     "rumoh",
+     "rumah"
+    ],
+    [
+     "aku",
+     "saya"
+    ],
+    [
+     "dop ade",
+     "tiada"
+    ],
+    [
+     "semalang",
+     "semalam"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R011",
+   "standard_malay": "Assalamualaikum, saya anak di KL. Keluarga saya 6 orang terkandas di Kampung Padang Lembu, Pasir Mas. Nenek saya tak boleh berjalan. Mereka tiada makanan sejak 2 hari. Tolong bantu.",
+   "location": {
+    "node_id": "KG-PADANGLEMBU",
+    "place": "Kampung Padang Lembu",
+    "district": "Pasir Mas",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 6,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 1,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 1,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "Family of 6 stranded without food for 2 days; grandmother cannot walk.",
+   "dialect_terms": [],
+   "ambiguities": []
+  },
+  {
+   "id": "R012",
+   "standard_malay": "Saya di Padang Lembu juga, hujung kampung dekat sawah. Kami 3 orang sahaja. Hendak minta air minuman dan lilin.",
+   "location": {
+    "node_id": "KG-PADANGLEMBU",
+    "place": "Kampung Padang Lembu",
+    "district": "Pasir Mas",
+    "landmark": "hujung kampung dekat bendang"
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 3,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "water_5l",
+    "candle_torch"
+   ],
+   "explicit_quantities": {},
+   "urgency": "medium",
+   "life_threatening": false,
+   "urgency_reason": "Small household asking for water and candles; no danger stated.",
+   "dialect_terms": [
+    [
+     "jugok",
+     "juga"
+    ],
+    [
+     "bendang",
+     "sawah"
+    ],
+    [
+     "jah",
+     "sahaja"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R013",
+   "standard_malay": "Jalan masuk Tanjung Seri putus, kami 20 lebih orang terkandas di balai raya. Ada budak kecil dan orang tua. Mahu makanan dan ubat.",
+   "location": {
+    "node_id": "KG-TANJUNGSERI",
+    "place": "Kampung Tanjung Seri",
+    "district": "Hulu Terengganu",
+    "landmark": null
+   },
+   "site": "community_hall",
+   "situation": "none",
+   "people_total": 20,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 1,
+    "infants": 0,
+    "children": 1,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack",
+    "medical_kit"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "20+ stranded with children and elderly; access road cut.",
+   "dialect_terms": [
+    [
+     "jalang",
+     "jalan"
+    ],
+    [
+     "terkandah",
+     "terkandas"
+    ],
+    [
+     "ubak",
+     "ubat"
+    ]
+   ],
+   "ambiguities": [
+    "'20 lebih' taken as 20.",
+    "Number of children and elderly not given."
+   ]
+  },
+  {
+   "id": "R014",
+   "standard_malay": "Anak saya baru 3 bulan, susu formula sudah habis. Lampin pun tinggal sedikit. Kampung Sura Lama, Dungun.",
+   "location": {
+    "node_id": "KG-SURALAMA",
+    "place": "Kampung Sura Lama",
+    "district": "Dungun",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "infant_no_milk",
+   "people_total": 2,
+   "people_stated": false,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 1,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "baby_milk",
+    "diapers"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "3-month-old baby with no formula left.",
+   "dialect_terms": [
+    [
+     "anok",
+     "anak"
+    ],
+    [
+     "bulang",
+     "bulan"
+    ],
+    [
+     "abih",
+     "habis"
+    ]
+   ],
+   "ambiguities": [
+    "Head count not given; at least parent and baby."
+   ]
+  },
+  {
+   "id": "R015",
+   "standard_malay": "Kg Nipah Hulu air mula naik. Kami 7 orang, belum masuk rumah lagi tapi takut malam ini. Minta makanan sedikit dan ubat nyamuk.",
+   "location": {
+    "node_id": "KG-NIPAHHULU",
+    "place": "Kampung Nipah Hulu",
+    "district": "Pasir Puteh",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 7,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack",
+    "hygiene_kit"
+   ],
+   "explicit_quantities": {},
+   "urgency": "medium",
+   "life_threatening": false,
+   "urgency_reason": "Water rising but not yet in the house.",
+   "dialect_terms": [
+    [
+     "mulo",
+     "mula"
+    ],
+    [
+     "ubak nyamok",
+     "ubat nyamuk"
+    ]
+   ],
+   "ambiguities": [
+    "Mosquito coil mapped to the hygiene kit."
+   ]
+  },
+  {
+   "id": "R016",
+   "standard_malay": "Kakak saya di Getah Merah hendak bersalin, suaminya kata air sudah menutup jalan. Kami sangat takut, tolong!",
+   "location": {
+    "node_id": "KG-GETAHMERAH",
+    "place": "Kampung Getah Merah",
+    "district": "Tanah Merah",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "labour",
+   "people_total": 2,
+   "people_stated": false,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 1,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "rescue_referral"
+   ],
+   "explicit_quantities": {},
+   "urgency": "critical",
+   "life_threatening": true,
+   "urgency_reason": "Woman in labour, road blocked by water.",
+   "dialect_terms": [
+    [
+     "kakok",
+     "kakak"
+    ],
+    [
+     "laki",
+     "suami"
+    ],
+    [
+     "kato",
+     "kata"
+    ],
+    [
+     "aye",
+     "air"
+    ]
+   ],
+   "ambiguities": [
+    "Reported by a relative; head count not given."
+   ]
+  },
+  {
+   "id": "R017",
+   "standard_malay": "Assalamualaikum. Rumah kami di Kampung Pantai Seri, Bachok dinaiki air paras buku lali. Seramai 5 orang. Kami masih ada makanan untuk hari ini, tapi perlukan air bersih esok.",
+   "location": {
+    "node_id": "KG-PANTAISERI",
+    "place": "Kampung Pantai Seri",
+    "district": "Bachok",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 5,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "water_5l"
+   ],
+   "explicit_quantities": {},
+   "urgency": "low",
+   "life_threatening": false,
+   "urgency_reason": "Ankle-deep water, food for today; water needed tomorrow.",
+   "dialect_terms": [],
+   "ambiguities": []
+  },
+  {
+   "id": "R018",
+   "standard_malay": "Kami 9 orang di Air Puteh Lama, Kemaman. Air naik cepat sangat. Ada seorang pakcik kencing manis, ubat insulinnya tinggal sedikit.",
+   "location": {
+    "node_id": "KG-AIRPUTEHLAMA",
+    "place": "Kampung Air Puteh Lama",
+    "district": "Kemaman",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 9,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 1
+   },
+   "needs": [
+    "special_medical"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "Water rising fast; diabetic man running out of insulin.",
+   "dialect_terms": [
+    [
+     "cepak",
+     "cepat"
+    ],
+    [
+     "gile",
+     "sangat"
+    ],
+    [
+     "die",
+     "dia"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R019",
+   "standard_malay": "Tok imam surau Paya Merbau minta tolong: 12 orang tidur di surau, makanan tidak cukup, selimut tiada.",
+   "location": {
+    "node_id": "KG-PAYAMERBAU",
+    "place": "Kampung Paya Merbau",
+    "district": "Setiu",
+    "landmark": null
+   },
+   "site": "surau",
+   "situation": "none",
+   "people_total": 12,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack",
+    "blanket"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "12 at the surau short of food and blankets.",
+   "dialect_terms": [
+    [
+     "tok imang",
+     "tok imam"
+    ],
+    [
+     "tidok",
+     "tidur"
+    ],
+    [
+     "dok cukup",
+     "tidak cukup"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R020",
+   "standard_malay": "Anak saya umur 4 tahun demam panas, sudah tiga hari. Air keliling rumah, tidak boleh keluar. Kg Tebing Tinggi, Kuala Krai. Tolong cepat.",
+   "location": {
+    "node_id": "KG-TEBINGTINGGI",
+    "place": "Kampung Tebing Tinggi",
+    "district": "Kuala Krai",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "sick_child",
+   "people_total": 2,
+   "people_stated": false,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 1,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "medical_kit",
+    "rescue_referral"
+   ],
+   "explicit_quantities": {},
+   "urgency": "critical",
+   "life_threatening": true,
+   "urgency_reason": "Child with high fever for 3 days, family cut off.",
+   "dialect_terms": [
+    [
+     "panah",
+     "panas"
+    ],
+    [
+     "tigo",
+     "tiga"
+    ],
+    [
+     "kluar",
+     "keluar"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R021",
+   "standard_malay": "Seluruh Kampung Gong Kemuning di Besut terputus. Lebih kurang 30 orang, belum ada bantuan sampai lagi. Makanan dan air minuman paling penting.",
+   "location": {
+    "node_id": "KG-GONGKEMUNING",
+    "place": "Kampung Gong Kemuning",
+    "district": "Besut",
+    "landmark": null
+   },
+   "site": "village",
+   "situation": "none",
+   "people_total": 30,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack",
+    "water_5l"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "Whole village cut off, about 30 people, no aid yet.",
+   "dialect_terms": [
+    [
+     "terputuh",
+     "terputus"
+    ],
+    [
+     "bantuang",
+     "bantuan"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R022",
+   "standard_malay": "Saya di Pauh Lima, Machang. Air tidak tinggi sangat, paras lutut. 4 orang. Minta selimut dan baju kering kalau ada.",
+   "location": {
+    "node_id": "KG-PAUHLIMA",
+    "place": "Kampung Pauh Lima",
+    "district": "Machang",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 4,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "blanket",
+    "clothing_pack"
+   ],
+   "explicit_quantities": {},
+   "urgency": "low",
+   "life_threatening": false,
+   "urgency_reason": "Knee-high water, asks for comfort items 'if available'.",
+   "dialect_terms": [
+    [
+     "Pauh Limo",
+     "Pauh Lima"
+    ],
+    [
+     "keghing",
+     "kering"
+    ],
+    [
+     "kalu",
+     "kalau"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R023",
+   "standard_malay": "Saya dari Kampung Bendang Kering, Rantau Panjang. Kami 10 orang dalam 2 keluarga. Air sudah paras dada di jalan utama, kereta tak boleh lalu. Perlu makanan kering, air dan susu bayi.",
+   "location": {
+    "node_id": "KG-BENDANGKERING",
+    "place": "Kampung Bendang Kering",
+    "district": "Pasir Mas",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 10,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 1,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack",
+    "water_5l",
+    "baby_milk"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "Two families cut off by chest-deep water on the main road; baby milk needed.",
+   "dialect_terms": [],
+   "ambiguities": [
+    "Number of babies not given; assumed one."
+   ]
+  },
+  {
+   "id": "R024",
+   "standard_malay": "Rumah Mak Som di Padang Lembu, 6 orang di dalamnya, neneknya tidak boleh berjalan. Sudah lama tiada makanan.",
+   "location": {
+    "node_id": "KG-PADANGLEMBU",
+    "place": "Kampung Padang Lembu",
+    "district": "Pasir Mas",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 6,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 1,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 1,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "Household of 6 without food; grandmother cannot walk.",
+   "dialect_terms": [
+    [
+     "dale",
+     "dalam"
+    ],
+    [
+     "lamo",
+     "lama"
+    ],
+    [
+     "tokdok",
+     "tiada"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R025",
+   "standard_malay": "Saya di PPS Gong Pasir juga, hendak beritahu tilam dan bantal tidak cukup, ramai budak tidur atas lantai.",
+   "location": {
+    "node_id": "KG-GONGPASIR",
+    "place": "Kampung Gong Pasir",
+    "district": "Kuala Terengganu",
+    "landmark": null
+   },
+   "site": "relief_centre",
+   "situation": "none",
+   "people_total": null,
+   "people_stated": false,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 1,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "sleeping_mat"
+   ],
+   "explicit_quantities": {
+    "sleeping_mat": 10
+   },
+   "urgency": "medium",
+   "life_threatening": false,
+   "urgency_reason": "Relief centre short of mattresses; children sleeping on the floor.",
+   "dialect_terms": [
+    [
+     "royak",
+     "beritahu"
+    ],
+    [
+     "tilang",
+     "tilam"
+    ],
+    [
+     "tido",
+     "tidur"
+    ],
+    [
+     "atah",
+     "atas"
+    ]
+   ],
+   "ambiguities": [
+    "Head count not given; 10 mats assumed for 'ramai budak'."
+   ]
+  },
+  {
+   "id": "R026",
+   "standard_malay": "Saya hendak beritahu, rumah sebelah saya ada orang OKU duduk seorang, kerusi roda. Air sudah naik paras pinggang. Kg Pulau Rambai.",
+   "location": {
+    "node_id": "KG-PULAURAMBAI",
+    "place": "Kampung Pulau Rambai",
+    "district": "Kota Bharu",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "wheelchair_alone",
+   "people_total": 1,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 1,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "rescue_referral"
+   ],
+   "explicit_quantities": {},
+   "urgency": "critical",
+   "life_threatening": true,
+   "urgency_reason": "Wheelchair user alone with waist-high water.",
+   "dialect_terms": [
+    [
+     "sore",
+     "seorang"
+    ],
+    [
+     "ore OKU",
+     "orang kurang upaya"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R027",
+   "standard_malay": "Kami 6 orang, rumah di Sura Lama dekat sekolah. Air bersih tiada, paip pun mati.",
+   "location": {
+    "node_id": "KG-SURALAMA",
+    "place": "Kampung Sura Lama",
+    "district": "Dungun",
+    "landmark": "dekat sekolah"
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 6,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "water_5l"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "No clean water, piped supply off.",
+   "dialect_terms": [
+    [
+     "dekak",
+     "dekat"
+    ],
+    [
+     "sekoloh",
+     "sekolah"
+    ],
+    [
+     "dop ade",
+     "tiada"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R028",
+   "standard_malay": "Tolong, ibu saya pesakit dialisis di Kampung Pauh Lima, Machang. Dia sepatutnya buat dialisis semalam tapi jalan ke hospital ditutup air. Sekarang dia sesak nafas.",
+   "location": {
+    "node_id": "KG-PAUHLIMA",
+    "place": "Kampung Pauh Lima",
+    "district": "Machang",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "dialysis",
+   "people_total": 1,
+   "people_stated": false,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 1
+   },
+   "needs": [
+    "special_medical",
+    "rescue_referral"
+   ],
+   "explicit_quantities": {},
+   "urgency": "critical",
+   "life_threatening": true,
+   "urgency_reason": "Dialysis patient missed treatment and is breathless.",
+   "dialect_terms": [],
+   "ambiguities": []
+  },
+  {
+   "id": "R029",
+   "standard_malay": "Rumah saya di hujung Tanjung Seri, tepi sungai. Kami 3 beranak, tidak boleh keluar. Beras ada lagi sedikit, tapi gas sudah habis.",
+   "location": {
+    "node_id": "KG-TANJUNGSERI",
+    "place": "Kampung Tanjung Seri",
+    "district": "Hulu Terengganu",
+    "landmark": "hujung kampung tepi sungai"
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 3,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 1,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack"
+   ],
+   "explicit_quantities": {},
+   "urgency": "medium",
+   "life_threatening": false,
+   "urgency_reason": "Family of 3 trapped by the river, gas for cooking gone.",
+   "dialect_terms": [
+    [
+     "beranok",
+     "beranak"
+    ],
+    [
+     "kelua",
+     "keluar"
+    ]
+   ],
+   "ambiguities": [
+    "Gas cannot be supplied; ready-to-eat food packs proposed instead."
+   ]
+  },
+  {
+   "id": "R030",
+   "standard_malay": "Tolong hantar makanan ke rumah kami dekat masjid, air sudah naik. Ada 7 orang termasuk bayi.",
+   "location": {
+    "node_id": null,
+    "place": null,
+    "district": null,
+    "landmark": "dekat masjid"
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 7,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 1,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "7 people including a baby, water rising.",
+   "dialect_terms": [],
+   "ambiguities": [
+    "No kampung or district named. A person must call back to locate them."
+   ]
+  },
+  {
+   "id": "R031",
+   "standard_malay": "Kakak saya di Sura Lama, anaknya 3 bulan, susu sudah habis. Tolong hantar susu dan lampin.",
+   "location": {
+    "node_id": "KG-SURALAMA",
+    "place": "Kampung Sura Lama",
+    "district": "Dungun",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "infant_no_milk",
+   "people_total": 2,
+   "people_stated": false,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 1,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "baby_milk",
+    "diapers"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "3-month-old baby out of formula.",
+   "dialect_terms": [
+    [
+     "anok",
+     "anak"
+    ],
+    [
+     "bulang",
+     "bulan"
+    ],
+    [
+     "pampers",
+     "lampin"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R032",
+   "standard_malay": "Saya Pak Mat, Tok Sira. Kami dua laki bini sahaja, orang tua. Air paras lutut, boleh tahan lagi, tapi ubat batuk tiada.",
+   "location": {
+    "node_id": "KG-TOKSIRA",
+    "place": "Kampung Tok Sira",
+    "district": "Tumpat",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 2,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 2,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "medical_kit"
+   ],
+   "explicit_quantities": {},
+   "urgency": "medium",
+   "life_threatening": false,
+   "urgency_reason": "Elderly couple, knee-high water, coping but no cough medicine.",
+   "dialect_terms": [
+    [
+     "laki bini",
+     "suami isteri"
+    ],
+    [
+     "buleh taha",
+     "boleh tahan"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R033",
+   "standard_malay": "Asrama pelajar sekolah di Durian Mentega, 25 orang pelajar dan 2 warden terkandas. Makanan tinggal untuk sehari sahaja.",
+   "location": {
+    "node_id": "KG-DURIANMENTEGA",
+    "place": "Kampung Durian Mentega",
+    "district": "Kuala Terengganu",
+    "landmark": null
+   },
+   "site": "hostel",
+   "situation": "none",
+   "people_total": 27,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 25,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "27 at a school hostel with one day of food.",
+   "dialect_terms": [
+    [
+     "budok sekoloh",
+     "budak sekolah"
+    ],
+    [
+     "je",
+     "sahaja"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R034",
+   "standard_malay": "Kami 5 orang di Getah Merah. Air sudah masuk dapur. Minta beras, air minuman dan ubat demam untuk budak.",
+   "location": {
+    "node_id": "KG-GETAHMERAH",
+    "place": "Kampung Getah Merah",
+    "district": "Tanah Merah",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 5,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 1,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack",
+    "water_5l",
+    "medical_kit"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "Water in the house, child needs fever medicine.",
+   "dialect_terms": [
+    [
+     "beghah",
+     "beras"
+    ],
+    [
+     "ubak",
+     "ubat"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R035",
+   "standard_malay": "Air sudah naik paras dada!! Kami 4 orang, dua anak masih kecil. Rumah tiada tingkat atas. Kg Bendang Kering, Rantau Panjang. Tolong!!",
+   "location": {
+    "node_id": "KG-BENDANGKERING",
+    "place": "Kampung Bendang Kering",
+    "district": "Pasir Mas",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "chest_deep",
+   "people_total": 4,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 2,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "rescue_referral"
+   ],
+   "explicit_quantities": {},
+   "urgency": "critical",
+   "life_threatening": true,
+   "urgency_reason": "Chest-high water inside, small children, no upper floor.",
+   "dialect_terms": [
+    [
+     "dado",
+     "dada"
+    ],
+    [
+     "Keghing",
+     "Kering"
+    ],
+    [
+     "ateh",
+     "atas"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R036",
+   "standard_malay": "Pakcik saya duduk seorang di Alur Lembah, tidak menjawab telefon sejak pagi. Rumahnya rendah. Sangat risau.",
+   "location": {
+    "node_id": "KG-ALURLEMBAH",
+    "place": "Kampung Alur Lembah",
+    "district": "Besut",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "unreachable",
+   "people_total": 1,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 1,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "rescue_referral"
+   ],
+   "explicit_quantities": {},
+   "urgency": "critical",
+   "life_threatening": true,
+   "urgency_reason": "Elderly man alone in a low house, unreachable since morning.",
+   "dialect_terms": [
+    [
+     "dok jawab",
+     "tidak menjawab"
+    ],
+    [
+     "rendoh",
+     "rendah"
+    ],
+    [
+     "sunggoh",
+     "sungguh"
+    ]
+   ],
+   "ambiguities": [
+    "Age not stated; 'pakcik' living alone treated as elderly."
+   ]
+  },
+  {
+   "id": "R037",
+   "standard_malay": "Gong Kemuning belum ada sesiapa sampai lagi. Lebih 30 orang lapar. Budak-budak menangis hendak makan.",
+   "location": {
+    "node_id": "KG-GONGKEMUNING",
+    "place": "Kampung Gong Kemuning",
+    "district": "Besut",
+    "landmark": null
+   },
+   "site": "village",
+   "situation": "none",
+   "people_total": 30,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 1,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "30+ hungry, children crying, no aid yet.",
+   "dialect_terms": [
+    [
+     "sape",
+     "sesiapa"
+    ],
+    [
+     "lapo",
+     "lapar"
+    ],
+    [
+     "nangih",
+     "menangis"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R038",
+   "standard_malay": "Saya sukarelawan di Kuala Krai. Di PPS Dewan Orang Ramai Tebing Tinggi ada 55 mangsa, kekurangan selimut (perlu 30 helai) dan pek kebersihan.",
+   "location": {
+    "node_id": "KG-TEBINGTINGGI",
+    "place": "Kampung Tebing Tinggi",
+    "district": "Kuala Krai",
+    "landmark": "PPS Dewan Orang Ramai Tebing Tinggi"
+   },
+   "site": "relief_centre",
+   "situation": "none",
+   "people_total": 55,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "blanket",
+    "hygiene_kit"
+   ],
+   "explicit_quantities": {
+    "blanket": 30
+   },
+   "urgency": "medium",
+   "life_threatening": false,
+   "urgency_reason": "Relief centre of 55 short of blankets and hygiene kits.",
+   "dialect_terms": [],
+   "ambiguities": []
+  },
+  {
+   "id": "R039",
+   "standard_malay": "Saya di Kg Nipah Hulu tadi, 7 orang. Sekarang air sudah masuk rumah paras pinggang. Ada seorang orang tua, tolong cepat sedikit.",
+   "location": {
+    "node_id": "KG-NIPAHHULU",
+    "place": "Kampung Nipah Hulu",
+    "district": "Pasir Puteh",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 7,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 1,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "Water now waist-high inside; an elderly person present.",
+   "dialect_terms": [
+    [
+     "loni",
+     "sekarang"
+    ],
+    [
+     "ore tuo",
+     "orang tua"
+    ],
+    [
+     "sore",
+     "seorang"
+    ]
+   ],
+   "ambiguities": [
+    "No new need named; refers to an earlier message ('tadi')."
+   ]
+  },
+  {
+   "id": "R040",
+   "standard_malay": "Mak cik Nab di Pauh Lima itu perlu cuci darah, sudah terlepas sekali. Dia sudah sesak nafas. Tolong bawa ke hospital.",
+   "location": {
+    "node_id": "KG-PAUHLIMA",
+    "place": "Kampung Pauh Lima",
+    "district": "Machang",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "dialysis",
+   "people_total": 1,
+   "people_stated": false,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 1
+   },
+   "needs": [
+    "special_medical",
+    "rescue_referral"
+   ],
+   "explicit_quantities": {},
+   "urgency": "critical",
+   "life_threatening": true,
+   "urgency_reason": "Missed dialysis, now breathless.",
+   "dialect_terms": [
+    [
+     "cuci daghoh",
+     "cuci darah"
+    ],
+    [
+     "terlepah",
+     "terlepas"
+    ],
+    [
+     "napah",
+     "nafas"
+    ],
+    [
+     "bawok",
+     "bawa"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R041",
+   "standard_malay": "Saya dan isteri di Air Puteh Lama, rumah tinggi sedikit. Masih okey, cuma hendak minta air minuman dan lilin.",
+   "location": {
+    "node_id": "KG-AIRPUTEHLAMA",
+    "place": "Kampung Air Puteh Lama",
+    "district": "Kemaman",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 2,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "water_5l",
+    "candle_torch"
+   ],
+   "explicit_quantities": {},
+   "urgency": "low",
+   "life_threatening": false,
+   "urgency_reason": "Couple coping in a raised house; small request.",
+   "dialect_terms": [
+    [
+     "cume",
+     "cuma"
+    ],
+    [
+     "mintok",
+     "minta"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R042",
+   "standard_malay": "Segera: kumpulan 15 orang di Masjid Kg Tok Sira, Tumpat. Makanan ada tetapi tiada air minuman langsung. Ada 2 bayi.",
+   "location": {
+    "node_id": "KG-TOKSIRA",
+    "place": "Kampung Tok Sira",
+    "district": "Tumpat",
+    "landmark": "Masjid Kg Tok Sira"
+   },
+   "site": "mosque",
+   "situation": "none",
+   "people_total": 15,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 2,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "water_5l"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "15 at a mosque with no drinking water, 2 babies.",
+   "dialect_terms": [],
+   "ambiguities": []
+  },
+  {
+   "id": "R043",
+   "standard_malay": "Mak saya terlantar atas katil, tidak boleh bangun. Air sudah sampai paras katil. Saya seorang tidak larat angkat. Lubuk Tembus, Kuala Krai.",
+   "location": {
+    "node_id": "KG-LUBUKTEMBUS",
+    "place": "Kampung Lubuk Tembus",
+    "district": "Kuala Krai",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "bedridden",
+   "people_total": 2,
+   "people_stated": false,
+   "vulnerable": {
+    "elderly": 1,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 1,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "rescue_referral"
+   ],
+   "explicit_quantities": {},
+   "urgency": "critical",
+   "life_threatening": true,
+   "urgency_reason": "Bedridden woman, water at bed level, carer cannot lift her.",
+   "dialect_terms": [
+    [
+     "mak",
+     "ibu"
+    ],
+    [
+     "ateh",
+     "atas"
+    ],
+    [
+     "sore",
+     "seorang"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R044",
+   "standard_malay": "Kami dari Kampung Tanjung Seri juga, di balai raya. 22 orang semuanya sekarang. Perlu ubat demam dan ubat cirit-birit.",
+   "location": {
+    "node_id": "KG-TANJUNGSERI",
+    "place": "Kampung Tanjung Seri",
+    "district": "Hulu Terengganu",
+    "landmark": null
+   },
+   "site": "community_hall",
+   "situation": "none",
+   "people_total": 22,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "medical_kit"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "22 at the community hall needing fever and diarrhoea medicine.",
+   "dialect_terms": [
+    [
+     "jugok",
+     "juga"
+    ],
+    [
+     "semue",
+     "semua"
+    ],
+    [
+     "lening",
+     "sekarang"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R045",
+   "standard_malay": "Penghulu Mukim: Kampung Gong Kemuning, Besut terputus hubungan sejak pagi. Anggaran 32 penduduk. Keperluan segera: makanan, air minuman, lampin bayi.",
+   "location": {
+    "node_id": "KG-GONGKEMUNING",
+    "place": "Kampung Gong Kemuning",
+    "district": "Besut",
+    "landmark": null
+   },
+   "site": "village",
+   "situation": "none",
+   "people_total": 32,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 1,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack",
+    "water_5l",
+    "diapers"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "Village of about 32 cut off since morning.",
+   "dialect_terms": [],
+   "ambiguities": [
+    "Number of babies not given."
+   ]
+  },
+  {
+   "id": "R046",
+   "standard_malay": "Rumah kami tepi pantai Pantai Seri, ombak dan air sungai naik serentak. 6 orang, ada orang tua dan budak. Makanan ada lagi tapi air minum tiada.",
+   "location": {
+    "node_id": "KG-PANTAISERI",
+    "place": "Kampung Pantai Seri",
+    "district": "Bachok",
+    "landmark": "tepi pantai"
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 6,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 1,
+    "infants": 0,
+    "children": 1,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "water_5l"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "Sea and river rising together; elderly and child, no drinking water.",
+   "dialect_terms": [
+    [
+     "ombok",
+     "ombak"
+    ],
+    [
+     "serentok",
+     "serentak"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R047",
+   "standard_malay": "Tolong! Ada kereta tersangkut di jambatan Sura Lama, ada orang di dalam! Air deras!",
+   "location": {
+    "node_id": "KG-SURALAMA",
+    "place": "Kampung Sura Lama",
+    "district": "Dungun",
+    "landmark": "jambatan Sura Lama"
+   },
+   "site": "vehicle",
+   "situation": "trapped_vehicle",
+   "people_total": 1,
+   "people_stated": false,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "rescue_referral"
+   ],
+   "explicit_quantities": {},
+   "urgency": "critical",
+   "life_threatening": true,
+   "urgency_reason": "Person trapped in a car on a bridge in fast water.",
+   "dialect_terms": [
+    [
+     "jambatang",
+     "jambatan"
+    ],
+    [
+     "dalang",
+     "dalam"
+    ]
+   ],
+   "ambiguities": []
+  },
+  {
+   "id": "R048",
+   "standard_malay": "Saya warden asrama di Durian Mentega, Kuala Terengganu. 27 orang termasuk saya terkandas. Bekalan makanan cukup untuk hari ini sahaja. Mohon bantuan makanan dan air.",
+   "location": {
+    "node_id": "KG-DURIANMENTEGA",
+    "place": "Kampung Durian Mentega",
+    "district": "Kuala Terengganu",
+    "landmark": null
+   },
+   "site": "hostel",
+   "situation": "none",
+   "people_total": 27,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 25,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "food_pack",
+    "water_5l"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "Hostel of 27 with food for today only.",
+   "dialect_terms": [],
+   "ambiguities": []
+  },
+  {
+   "id": "R049",
+   "standard_malay": "Assalamualaikum, hendak tanya bila bantuan akan sampai ke Kampung Pauh Lima? Rumah kami tidak naik air tapi jalan keluar tenggelam. 3 orang.",
+   "location": {
+    "node_id": "KG-PAUHLIMA",
+    "place": "Kampung Pauh Lima",
+    "district": "Machang",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 3,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 0,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [],
+   "explicit_quantities": {},
+   "urgency": "low",
+   "life_threatening": false,
+   "urgency_reason": "Asking when aid comes; house dry, exit road under water.",
+   "dialect_terms": [],
+   "ambiguities": [
+    "No need named; a person should reply."
+   ]
+  },
+  {
+   "id": "R050",
+   "standard_malay": "Saya orang Kelantan tetapi tinggal di Besut, Kg Gong Kemuning. Rumah kami 4 orang, hendak susu budak dan lampin.",
+   "location": {
+    "node_id": "KG-GONGKEMUNING",
+    "place": "Kampung Gong Kemuning",
+    "district": "Besut",
+    "landmark": null
+   },
+   "site": "house",
+   "situation": "none",
+   "people_total": 4,
+   "people_stated": true,
+   "vulnerable": {
+    "elderly": 0,
+    "infants": 1,
+    "children": 0,
+    "pregnant": 0,
+    "disabled": 0,
+    "chronic_ill": 0
+   },
+   "needs": [
+    "baby_milk",
+    "diapers"
+   ],
+   "explicit_quantities": {},
+   "urgency": "high",
+   "life_threatening": false,
+   "urgency_reason": "Household with a baby needing formula and diapers.",
+   "dialect_terms": [
+    [
+     "Kelate",
+     "Kelantan"
+    ],
+    [
+     "dok",
+     "tinggal"
+    ],
+    [
+     "nok",
+     "hendak"
+    ]
+   ],
+   "ambiguities": [
+    "Kelantan wording in a Terengganu kampung."
+   ]
+  }
+ ]
+}

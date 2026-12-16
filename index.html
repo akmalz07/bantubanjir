@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BantuBanjir: flood relief planner for dialect requests</title>
+<meta name="description" content="A working demo that reads Kelantan and Terengganu dialect flood relief requests, merges duplicates, ranks urgency and plans stock, vans and routes for a person to approve. Simulated data only.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5f73'/%3E%3Cpath d='M5 20c3 0 3-2 6-2s3 2 6 2 3-2 6-2 3 2 4 2v5H5z' fill='%23bfe9f2'/%3E%3Cpath d='M16 5l7 8h-4v4h-6v-4H9z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="sim-banner">Simulated data only. Fictional people and kampung, no real dispatch, nothing is sent anywhere. A person approves every plan.</div>
+<header class="top">
+  <div class="brand">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0b5f73"/><path d="M5 20c3 0 3-2 6-2s3 2 6 2 3-2 6-2 3 2 4 2v5H5z" fill="#bfe9f2"/><path d="M16 5l7 8h-4v4h-6v-4H9z" fill="#fff"/></svg>
+    <div><strong>BantuBanjir</strong><span>Flood relief planner for Kelantan and Terengganu dialect requests</span></div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="plan" class="active">Plan</button>
+    <button role="tab" data-tab="inbox">Inbox</button>
+    <button role="tab" data-tab="loghat">Loghat Mode</button>
+    <button role="tab" data-tab="results">Results</button>
+    <button role="tab" data-tab="about">How it works</button>
+  </nav>
+  <div class="top-actions">
+    <button id="chaos" class="chaos" title="Throw a random problem at the plan">Chaos Button</button>
+    <button id="reset" class="ghost" title="Back to the original 50 messages">Reset</button>
+  </div>
+</header>
+
+<main>
+  <section id="tab-plan" class="tab active">
+    <div id="kpis" class="kpis"></div>
+    <div id="chaos-log"></div>
+    <div class="plan-grid">
+      <div class="col">
+        <div class="panel">
+          <div class="panel-head"><h2>Priority queue</h2><span class="muted" id="queue-note"></span></div>
+          <div id="queue" class="queue"></div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="panel">
+          <div class="panel-head"><h2>Map</h2><div class="legend"><span class="lg open"></span>open <span class="lg shallow"></span>shallow flood, 4×4 and lorries only <span class="lg closed"></span>closed</div></div>
+          <div id="map" class="map"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2>Vehicles and routes</h2><span class="muted">Approve or hold each route</span></div>
+          <div id="routes"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2>For a person to handle</h2><span class="muted">Tick each one once it is passed on</span></div>
+          <div id="handoffs"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2>Stock short</h2></div>
+          <div id="shortages"></div>
+        </div>
+      </div>
+    </div>
+    <div id="approve-bar" class="approve-bar"></div>
+  </section>
+
+  <section id="tab-inbox" class="tab">
+    <div class="panel">
+      <div class="panel-head"><h2>All messages and what the LLM extracted</h2><span class="muted" id="inbox-note"></span></div>
+      <div class="filters"><label>Show <select id="inbox-filter"><option value="all">all</option><option value="kelantan">Kelantan dialect</option><option value="terengganu">Terengganu dialect</option><option value="standard">standard Malay</option><option value="mixed_english">mixed with English</option><option value="dup">merged duplicates</option></select></label></div>
+      <div id="inbox"></div>
+    </div>
+  </section>
+
+  <section id="tab-loghat" class="tab">
+    <div class="loghat-grid">
+      <div class="panel">
+        <div class="panel-head"><h2>Loghat Mode</h2></div>
+        <p class="muted">Paste a request in Kelantan or Terengganu dialect. See its standard Malay meaning, the details pulled out of it, and where it lands in today's plan.</p>
+        <label class="field">Try one from the inbox
+          <select id="lg-example"><option value="">Choose a message…</option></select>
+        </label>
+        <label class="field">Message
+          <textarea id="lg-text" rows="5" placeholder="e.g. Kawe 4 oghe dok Kg Pantai Seri, aye doh masuk ghumoh paras pinggang. Make doh abih."></textarea>
+        </label>
+        <details class="key-box">
+          <summary>Use live Claude (optional, your own API key)</summary>
+          <p class="muted small">Without a key, typed messages are read by the offline word list, and inbox messages use the saved Claude run. With a key, this page calls the Claude API straight from your browser. The key stays in this tab's memory and is gone when you close it.</p>
+          <label class="field">Anthropic API key <input id="lg-key" type="password" autocomplete="off" placeholder="sk-ant-…"></label>
+          <label class="field">Model <select id="lg-model"><option value="claude-opus-5-5">Claude Opus 5.5</option><option value="claude-sonnet-5-5">Claude Sonnet 5.5</option><option value="claude-haiku-5-5">Claude Haiku 5.5</option></select></label>
+        </details>
+        <div class="row"><button id="lg-run" class="primary">Read it</button><span id="lg-status" class="muted"></span></div>
+      </div>
+      <div id="lg-out" class="panel lg-out"><p class="muted">The result shows here.</p></div>
+    </div>
+  </section>
+
+  <section id="tab-results" class="tab"><div id="results"></div></section>
+
+  <section id="tab-about" class="tab"><div class="panel prose" id="about"></div></section>
+</main>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

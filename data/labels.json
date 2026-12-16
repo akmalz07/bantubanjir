@@ -1,0 +1,2579 @@
+[
+ {
+  "id": "R001",
+  "received_at": "2026-12-20T06:05:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S001",
+  "variety": "kelantan",
+  "text": "Assalamualaikum, ambo dok Kg Tok Sira, Tumpat. Aye doh masuk ghumoh paras pinggang. Kawe 5 oghe, ado budok kecik duo. Make doh abih, tulong hanta beghah nga aye minum.",
+  "standard_malay": "Assalamualaikum, saya tinggal di Kg Tok Sira, Tumpat. Air sudah masuk rumah paras pinggang. Kami 5 orang, ada dua budak kecil. Makanan sudah habis, tolong hantar beras dan air minuman.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Tumpat",
+   "place": "Kampung Tok Sira",
+   "node_id": "KG-TOKSIRA",
+   "landmark": null
+  },
+  "people_total": 5,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 2,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack",
+   "water_5l"
+  ],
+  "quantities": {
+   "food_pack": 5,
+   "water_5l": 5
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Water waist-high inside house, food finished, 2 young children.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R032",
+   "R042"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "ambo",
+    "dok",
+    "aye",
+    "doh",
+    "ghumoh",
+    "kawe",
+    "oghe",
+    "budok",
+    "make",
+    "abih",
+    "hanta",
+    "beghah",
+    "nga"
+   ]
+  }
+ },
+ {
+  "id": "R002",
+  "received_at": "2026-12-20T06:14:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S002",
+  "variety": "kelantan",
+  "text": "Tulong!! Ayoh ambo tuo doh, 78 tahun, dok ateh bumbung ghumoh. Aye naik lagi. Dio tok leh beghenang. Kg Lubuk Tembus, ghumoh cat biru dekat surau.",
+  "standard_malay": "Tolong!! Ayah saya sudah tua, 78 tahun, berada di atas bumbung rumah. Air naik lagi. Dia tidak boleh berenang. Kg Lubuk Tembus, rumah cat biru dekat surau.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Kuala Krai",
+   "place": "Kampung Lubuk Tembus",
+   "node_id": "KG-LUBUKTEMBUS",
+   "landmark": "rumah cat biru dekat surau"
+  },
+  "people_total": 1,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 1,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "rescue_referral"
+  ],
+  "quantities": {},
+  "urgency": "critical",
+  "life_threatening": true,
+  "urgency_reason": "Elderly man on roof, water rising, cannot swim.",
+  "duplicate_group": "D03",
+  "duplicate_role": "canonical",
+  "hard_negative_of": [
+   "R043"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "ayoh",
+    "tuo",
+    "ateh",
+    "dio",
+    "tok leh",
+    "beghenang"
+   ]
+  }
+ },
+ {
+  "id": "R003",
+  "received_at": "2026-12-20T06:22:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S003",
+  "variety": "kelantan",
+  "text": "Kawe sekeluargo 6 oghe dok Kg Padang Lembu. Tok kawe sakik kaki tok leh jale. Doh duo aghi takdok make. Mitok tulong hanta make nga selimut.",
+  "standard_malay": "Kami sekeluarga 6 orang di Kg Padang Lembu. Nenek saya sakit kaki, tidak boleh berjalan. Sudah dua hari tiada makanan. Minta tolong hantar makanan dan selimut.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Pasir Mas",
+   "place": "Kampung Padang Lembu",
+   "node_id": "KG-PADANGLEMBU",
+   "landmark": null
+  },
+  "people_total": 6,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 1,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 1,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack",
+   "blanket"
+  ],
+  "quantities": {
+   "food_pack": 6,
+   "blanket": 6
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "No food for 2 days, elderly woman who cannot walk.",
+  "duplicate_group": "D01",
+  "duplicate_role": "canonical",
+  "hard_negative_of": [
+   "R012"
+  ],
+  "ambiguities": [
+   "District not named in message; inferred from kampung."
+  ],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "sekeluargo",
+    "tok (nenek)",
+    "sakik",
+    "jale",
+    "aghi",
+    "takdok",
+    "mitok"
+   ]
+  }
+ },
+ {
+  "id": "R004",
+  "received_at": "2026-12-20T06:31:00+08:00",
+  "channel": "sms",
+  "sender_id": "S004",
+  "variety": "standard",
+  "text": "Salam. Saya di PPS SK Gong Pasir, Kuala Terengganu. Sekarang ada lebih kurang 40 mangsa di sini. Kami perlukan air minuman, tuala wanita dan lampin bayi saiz M. Terima kasih.",
+  "standard_malay": "Salam. Saya di PPS SK Gong Pasir, Kuala Terengganu. Sekarang ada lebih kurang 40 mangsa di sini. Kami perlukan air minuman, tuala wanita dan lampin bayi saiz M. Terima kasih.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Kuala Terengganu",
+   "place": "Kampung Gong Pasir",
+   "node_id": "KG-GONGPASIR",
+   "landmark": "PPS Sekolah Kebangsaan Gong Pasir"
+  },
+  "people_total": 40,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "water_5l",
+   "hygiene_kit",
+   "diapers"
+  ],
+  "quantities": {
+   "water_5l": 40,
+   "hygiene_kit": 8,
+   "diapers": 4
+  },
+  "urgency": "medium",
+  "life_threatening": false,
+  "urgency_reason": "Relief centre (PPS) already sheltered; basic items short.",
+  "duplicate_group": "D09",
+  "duplicate_role": "canonical",
+  "hard_negative_of": [],
+  "ambiguities": [
+   "'lebih kurang 40' is approximate.",
+   "Number of babies not stated; diapers set to 4 packs."
+  ],
+  "native_check": {
+   "needed": false,
+   "status": "not_needed",
+   "key_terms": []
+  }
+ },
+ {
+  "id": "R005",
+  "received_at": "2026-12-20T06:36:00+08:00",
+  "channel": "facebook",
+  "sender_id": "S005",
+  "variety": "kelantan",
+  "text": "Ado ore tuo dok ateh bumbung kat Lubuk Tembus, ghumoh biru sebeloh surau. Aye deghah sungguh. Sapo-sapo tulong cepat!!",
+  "standard_malay": "Ada orang tua di atas bumbung di Lubuk Tembus, rumah biru sebelah surau. Arus air sangat deras. Sesiapa tolong cepat!!",
+  "location": {
+   "state": "Kelantan",
+   "district": "Kuala Krai",
+   "place": "Kampung Lubuk Tembus",
+   "node_id": "KG-LUBUKTEMBUS",
+   "landmark": "rumah biru sebelah surau"
+  },
+  "people_total": 1,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 1,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "rescue_referral"
+  ],
+  "quantities": {},
+  "urgency": "critical",
+  "life_threatening": true,
+  "urgency_reason": "Same person as R002, reported by a neighbour; strong current.",
+  "duplicate_group": "D03",
+  "duplicate_role": "duplicate",
+  "hard_negative_of": [
+   "R043"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "ore",
+    "sebeloh",
+    "deghah",
+    "sungguh",
+    "sapo-sapo"
+   ]
+  }
+ },
+ {
+  "id": "R006",
+  "received_at": "2026-12-20T06:44:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S006",
+  "variety": "terengganu",
+  "text": "Kamik 8 oghang kak Kampung Alur Lembah, Besut. Ayer dok surut lagi. Beras abih, susu budok pong dok ade doh. Tulong mung.",
+  "standard_malay": "Kami 8 orang di Kampung Alur Lembah, Besut. Air belum surut lagi. Beras habis, susu budak pun sudah tiada. Tolonglah.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Besut",
+   "place": "Kampung Alur Lembah",
+   "node_id": "KG-ALURLEMBAH",
+   "landmark": null
+  },
+  "people_total": 8,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 1,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack",
+   "water_5l",
+   "baby_milk"
+  ],
+  "quantities": {
+   "food_pack": 8,
+   "water_5l": 8,
+   "baby_milk": 1
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Food and infant milk finished.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R036"
+  ],
+  "ambiguities": [
+   "Age of 'budok' not stated; assumed 1 infant on formula."
+  ],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "kamik",
+    "oghang",
+    "kak",
+    "ayer",
+    "dok surut",
+    "pong",
+    "dok ade",
+    "mung"
+   ]
+  }
+ },
+ {
+  "id": "R007",
+  "received_at": "2026-12-20T06:52:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S007",
+  "variety": "terengganu",
+  "text": "Surau Paya Merbau lening ade 12 oghang tumpang, termasuk 3 orang tue. Kamik nok makang, ayer minung, nga selimuk.",
+  "standard_malay": "Surau Paya Merbau sekarang ada 12 orang menumpang, termasuk 3 orang tua. Kami perlukan makanan, air minuman dan selimut.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Setiu",
+   "place": "Kampung Paya Merbau",
+   "node_id": "KG-PAYAMERBAU",
+   "landmark": "Surau Paya Merbau"
+  },
+  "people_total": 12,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 3,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack",
+   "water_5l",
+   "blanket"
+  ],
+  "quantities": {
+   "food_pack": 12,
+   "water_5l": 12,
+   "blanket": 12
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "12 people sheltering at surau including 3 elderly, no supplies.",
+  "duplicate_group": "D02",
+  "duplicate_role": "canonical",
+  "hard_negative_of": [],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "lening",
+    "tumpang",
+    "tue",
+    "nok",
+    "makang",
+    "minung",
+    "nga",
+    "selimuk"
+   ]
+  }
+ },
+ {
+  "id": "R008",
+  "received_at": "2026-12-20T07:01:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S008",
+  "variety": "mixed_english",
+  "text": "Hi, my parents kat Kg Pulau Rambai, KB. Rumah dah naik air separas lutut. Dua orang je, both warga emas. Ubat darah tinggi ayah dah habis. Boleh tolong hantar?",
+  "standard_malay": "Ibu bapa saya di Kg Pulau Rambai, Kota Bharu. Rumah sudah dinaiki air paras lutut. Dua orang sahaja, kedua-duanya warga emas. Ubat darah tinggi ayah sudah habis. Boleh tolong hantar?",
+  "location": {
+   "state": "Kelantan",
+   "district": "Kota Bharu",
+   "place": "Kampung Pulau Rambai",
+   "node_id": "KG-PULAURAMBAI",
+   "landmark": null
+  },
+  "people_total": 2,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 2,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 1
+  },
+  "needs": [
+   "medical_kit",
+   "food_pack",
+   "water_5l"
+  ],
+  "quantities": {
+   "medical_kit": 1,
+   "food_pack": 2,
+   "water_5l": 2
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Two elderly, blood pressure medicine finished.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R026"
+  ],
+  "ambiguities": [
+   "Food and water not asked for; added as default for a flooded household."
+  ],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": []
+  }
+ },
+ {
+  "id": "R009",
+  "received_at": "2026-12-20T07:10:00+08:00",
+  "channel": "hotline_transcript",
+  "sender_id": "S009",
+  "variety": "kelantan",
+  "text": "Tulong! Bini ambo sarat mengandung, doh sakik nok beranok. Jale kluar doh putuh aye. Kg Getah Merah, Tanah Merah.",
+  "standard_malay": "Tolong! Isteri saya sarat mengandung, sudah sakit hendak bersalin. Jalan keluar sudah putus dinaiki air. Kg Getah Merah, Tanah Merah.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Tanah Merah",
+   "place": "Kampung Getah Merah",
+   "node_id": "KG-GETAHMERAH",
+   "landmark": null
+  },
+  "people_total": 2,
+  "people_stated": false,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 1,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "rescue_referral"
+  ],
+  "quantities": {},
+  "urgency": "critical",
+  "life_threatening": true,
+  "urgency_reason": "Woman in labour, road cut.",
+  "duplicate_group": "D05",
+  "duplicate_role": "canonical",
+  "hard_negative_of": [
+   "R034"
+  ],
+  "ambiguities": [
+   "Household size not stated; minimum 2."
+  ],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "bini",
+    "beranok",
+    "jale kluar",
+    "putuh"
+   ]
+  }
+ },
+ {
+  "id": "R010",
+  "received_at": "2026-12-20T07:18:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S010",
+  "variety": "terengganu",
+  "text": "Rumoh aku kak Tasik Sireh, Marang, ayer masuk paras peha. Kamik 4 oghang. Dop ade ape-ape nok makang doh dari semalang.",
+  "standard_malay": "Rumah saya di Tasik Sireh, Marang, air masuk paras peha. Kami 4 orang. Tiada apa-apa hendak dimakan sejak semalam.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Marang",
+   "place": "Kampung Tasik Sireh",
+   "node_id": "KG-TASIKSIREH",
+   "landmark": null
+  },
+  "people_total": 4,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack",
+   "water_5l"
+  ],
+  "quantities": {
+   "food_pack": 4,
+   "water_5l": 4
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "No food since last night, water thigh-high inside.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "rumoh",
+    "kak",
+    "dop ade",
+    "ape-ape",
+    "semalang"
+   ]
+  }
+ },
+ {
+  "id": "R011",
+  "received_at": "2026-12-20T07:25:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S011",
+  "variety": "standard",
+  "text": "Assalamualaikum, saya anak di KL. Keluarga saya 6 orang terkandas di Kampung Padang Lembu, Pasir Mas. Nenek saya tak boleh berjalan. Mereka tiada makanan sejak 2 hari. Tolong bantu.",
+  "standard_malay": "Assalamualaikum, saya anak di KL. Keluarga saya 6 orang terkandas di Kampung Padang Lembu, Pasir Mas. Nenek saya tak boleh berjalan. Mereka tiada makanan sejak 2 hari. Tolong bantu.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Pasir Mas",
+   "place": "Kampung Padang Lembu",
+   "node_id": "KG-PADANGLEMBU",
+   "landmark": null
+  },
+  "people_total": 6,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 1,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 1,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack"
+  ],
+  "quantities": {
+   "food_pack": 6
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Same family as R003, reported by a relative outside the area.",
+  "duplicate_group": "D01",
+  "duplicate_role": "duplicate",
+  "hard_negative_of": [
+   "R012"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": false,
+   "status": "not_needed",
+   "key_terms": []
+  }
+ },
+ {
+  "id": "R012",
+  "received_at": "2026-12-20T07:33:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S012",
+  "variety": "kelantan",
+  "text": "Ambo dok Padang Lembu jugok, hujung kampung dekat bendang. Kawe 3 oghe jah. Nok mitok aye minum nga lilin.",
+  "standard_malay": "Saya di Padang Lembu juga, hujung kampung dekat sawah. Kami 3 orang sahaja. Hendak minta air minuman dan lilin.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Pasir Mas",
+   "place": "Kampung Padang Lembu",
+   "node_id": "KG-PADANGLEMBU",
+   "landmark": "hujung kampung dekat sawah"
+  },
+  "people_total": 3,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "water_5l",
+   "candle_torch"
+  ],
+  "quantities": {
+   "water_5l": 3,
+   "candle_torch": 1
+  },
+  "urgency": "medium",
+  "life_threatening": false,
+  "urgency_reason": "Basic needs, no vulnerable people mentioned.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R003",
+   "R011",
+   "R024"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "jugok",
+    "bendang",
+    "jah",
+    "mitok"
+   ]
+  }
+ },
+ {
+  "id": "R013",
+  "received_at": "2026-12-20T07:41:00+08:00",
+  "channel": "sms",
+  "sender_id": "S013",
+  "variety": "terengganu",
+  "text": "Jalang masuk Tanjung Seri putuh, kamik 20 lebih oghang terkandah kak balai raya. Ade budok kecik nga oghang tue. Nok makang nga ubak.",
+  "standard_malay": "Jalan masuk ke Tanjung Seri putus, kami lebih 20 orang terkandas di balai raya. Ada budak kecil dan orang tua. Perlukan makanan dan ubat.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Hulu Terengganu",
+   "place": "Kampung Tanjung Seri",
+   "node_id": "KG-TANJUNGSERI",
+   "landmark": "balai raya"
+  },
+  "people_total": 20,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 1,
+   "infants": 0,
+   "children": 1,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack",
+   "water_5l",
+   "medical_kit"
+  ],
+  "quantities": {
+   "food_pack": 20,
+   "water_5l": 20,
+   "medical_kit": 4
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Large group cut off, children and elderly, needs food and medicine.",
+  "duplicate_group": "D11",
+  "duplicate_role": "canonical",
+  "hard_negative_of": [
+   "R029"
+  ],
+  "ambiguities": [
+   "'20 lebih' is a lower bound.",
+   "Counts of children and elderly not stated."
+  ],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "jalang",
+    "putuh",
+    "terkandah",
+    "ubak"
+   ]
+  }
+ },
+ {
+  "id": "R014",
+  "received_at": "2026-12-20T07:50:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S014",
+  "variety": "terengganu",
+  "text": "Anok aku baru 3 bulang, susu formula abih doh. Lampin pong tinggal sikit. Kampung Sura Lama, Dungun.",
+  "standard_malay": "Anak saya baru 3 bulan, susu formula sudah habis. Lampin pun tinggal sedikit. Kampung Sura Lama, Dungun.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Dungun",
+   "place": "Kampung Sura Lama",
+   "node_id": "KG-SURALAMA",
+   "landmark": null
+  },
+  "people_total": 2,
+  "people_stated": false,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 1,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "baby_milk",
+   "diapers"
+  ],
+  "quantities": {
+   "baby_milk": 1,
+   "diapers": 1
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "3-month-old infant without formula.",
+  "duplicate_group": "D04",
+  "duplicate_role": "canonical",
+  "hard_negative_of": [
+   "R027",
+   "R047"
+  ],
+  "ambiguities": [
+   "Household size not stated; minimum 2."
+  ],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "anok",
+    "bulang",
+    "abih doh",
+    "pong"
+   ]
+  }
+ },
+ {
+  "id": "R015",
+  "received_at": "2026-12-20T07:58:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S015",
+  "variety": "kelantan",
+  "text": "Kg Nipah Hulu aye mulo naik. Kawe 7 oghe, belum masuk ghumoh lagi tapi takut malam ni. Mitok make sikit nga ubak nyamok.",
+  "standard_malay": "Di Kg Nipah Hulu air mula naik. Kami 7 orang, air belum masuk rumah lagi tetapi takut malam ini. Minta sedikit makanan dan ubat nyamuk.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Pasir Puteh",
+   "place": "Kampung Nipah Hulu",
+   "node_id": "KG-NIPAHHULU",
+   "landmark": null
+  },
+  "people_total": 7,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack",
+   "hygiene_kit"
+  ],
+  "quantities": {
+   "food_pack": 7,
+   "hygiene_kit": 2
+  },
+  "urgency": "low",
+  "life_threatening": false,
+  "urgency_reason": "Water rising but not yet inside the house.",
+  "duplicate_group": "D10",
+  "duplicate_role": "canonical",
+  "hard_negative_of": [],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "mulo",
+    "ubak nyamok"
+   ]
+  }
+ },
+ {
+  "id": "R016",
+  "received_at": "2026-12-20T08:06:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S016",
+  "variety": "kelantan",
+  "text": "Kakok ambo kat Getah Merah nok beranok, laki dio kato aye doh tutup jale. Kawe takut sungguh, tulong!",
+  "standard_malay": "Kakak saya di Getah Merah hendak bersalin, suaminya kata air sudah tutup jalan. Kami sangat takut, tolong!",
+  "location": {
+   "state": "Kelantan",
+   "district": "Tanah Merah",
+   "place": "Kampung Getah Merah",
+   "node_id": "KG-GETAHMERAH",
+   "landmark": null
+  },
+  "people_total": 2,
+  "people_stated": false,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 1,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "rescue_referral"
+  ],
+  "quantities": {},
+  "urgency": "critical",
+  "life_threatening": true,
+  "urgency_reason": "Same woman in labour as R009, reported by her sister.",
+  "duplicate_group": "D05",
+  "duplicate_role": "duplicate",
+  "hard_negative_of": [
+   "R034"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "kakok",
+    "laki dio",
+    "kato"
+   ]
+  }
+ },
+ {
+  "id": "R017",
+  "received_at": "2026-12-20T08:14:00+08:00",
+  "channel": "facebook",
+  "sender_id": "S017",
+  "variety": "standard",
+  "text": "Assalamualaikum. Rumah kami di Kampung Pantai Seri, Bachok dinaiki air paras buku lali. Seramai 5 orang. Kami masih ada makanan untuk hari ini, tapi perlukan air bersih esok.",
+  "standard_malay": "Assalamualaikum. Rumah kami di Kampung Pantai Seri, Bachok dinaiki air paras buku lali. Seramai 5 orang. Kami masih ada makanan untuk hari ini, tapi perlukan air bersih esok.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Bachok",
+   "place": "Kampung Pantai Seri",
+   "node_id": "KG-PANTAISERI",
+   "landmark": null
+  },
+  "people_total": 5,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "water_5l"
+  ],
+  "quantities": {
+   "water_5l": 5
+  },
+  "urgency": "low",
+  "life_threatening": false,
+  "urgency_reason": "Ankle-deep water, food for today.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R046"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": false,
+   "status": "not_needed",
+   "key_terms": []
+  }
+ },
+ {
+  "id": "R018",
+  "received_at": "2026-12-20T08:22:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S018",
+  "variety": "terengganu",
+  "text": "Kamik 9 oghang kak Air Puteh Lama, Kemaman. Ayer naik cepak gile. Ade sorang pakcik kencing manis, ubak insulin die tinggal sikit.",
+  "standard_malay": "Kami 9 orang di Air Puteh Lama, Kemaman. Air naik sangat cepat. Ada seorang pakcik kencing manis, ubat insulin dia tinggal sedikit.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Kemaman",
+   "place": "Kampung Air Puteh Lama",
+   "node_id": "KG-AIRPUTEHLAMA",
+   "landmark": null
+  },
+  "people_total": 9,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 1
+  },
+  "needs": [
+   "food_pack",
+   "water_5l",
+   "special_medical"
+  ],
+  "quantities": {
+   "food_pack": 9,
+   "water_5l": 9
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Fast-rising water, diabetic running low on insulin.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R041"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "cepak",
+    "gile",
+    "ubak",
+    "die"
+   ]
+  }
+ },
+ {
+  "id": "R019",
+  "received_at": "2026-12-20T08:30:00+08:00",
+  "channel": "sms",
+  "sender_id": "S019",
+  "variety": "terengganu",
+  "text": "Tok imang surau Paya Merbau mintok tulong: 12 oghang tidok kak surau, makang dok cukup, selimuk dop ade.",
+  "standard_malay": "Tok imam surau Paya Merbau minta tolong: 12 orang tidur di surau, makanan tidak cukup, selimut tiada.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Setiu",
+   "place": "Kampung Paya Merbau",
+   "node_id": "KG-PAYAMERBAU",
+   "landmark": "Surau Paya Merbau"
+  },
+  "people_total": 12,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 3,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack",
+   "blanket"
+  ],
+  "quantities": {
+   "food_pack": 12,
+   "blanket": 12
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Same group as R007, reported by the imam.",
+  "duplicate_group": "D02",
+  "duplicate_role": "duplicate",
+  "hard_negative_of": [],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "imang",
+    "mintok",
+    "tidok",
+    "dok cukup",
+    "dop ade"
+   ]
+  }
+ },
+ {
+  "id": "R020",
+  "received_at": "2026-12-20T08:38:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S020",
+  "variety": "kelantan",
+  "text": "Anok ambo umur 4 tahun demam panah, doh tigo aghi. Aye keliling ghumoh tok leh kluar. Kg Tebing Tinggi, Kuala Krai. Tulong cepat.",
+  "standard_malay": "Anak saya umur 4 tahun demam panas, sudah tiga hari. Air keliling rumah, tidak boleh keluar. Kg Tebing Tinggi, Kuala Krai. Tolong cepat.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Kuala Krai",
+   "place": "Kampung Tebing Tinggi",
+   "node_id": "KG-TEBINGTINGGI",
+   "landmark": null
+  },
+  "people_total": 2,
+  "people_stated": false,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 1,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "rescue_referral",
+   "medical_kit"
+  ],
+  "quantities": {
+   "medical_kit": 1
+  },
+  "urgency": "critical",
+  "life_threatening": true,
+  "urgency_reason": "Young child with 3-day high fever, trapped by water.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R038"
+  ],
+  "ambiguities": [
+   "Household size not stated; minimum 2."
+  ],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "panah",
+    "tigo",
+    "keliling",
+    "kluar"
+   ]
+  }
+ },
+ {
+  "id": "R021",
+  "received_at": "2026-12-20T08:46:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S021",
+  "variety": "terengganu",
+  "text": "Seluruh Kampung Gong Kemuning kak Besut terputuh. Lebih kurang 30 oghang, belum ade bantuang sampai lagi. Makang nga ayer minung paling penting.",
+  "standard_malay": "Seluruh Kampung Gong Kemuning di Besut terputus. Lebih kurang 30 orang, belum ada bantuan sampai lagi. Makanan dan air minuman paling penting.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Besut",
+   "place": "Kampung Gong Kemuning",
+   "node_id": "KG-GONGKEMUNING",
+   "landmark": null
+  },
+  "people_total": 30,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack",
+   "water_5l"
+  ],
+  "quantities": {
+   "food_pack": 30,
+   "water_5l": 30
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Whole village cut off, no aid yet.",
+  "duplicate_group": "D06",
+  "duplicate_role": "canonical",
+  "hard_negative_of": [
+   "R050"
+  ],
+  "ambiguities": [
+   "'lebih kurang 30' is approximate."
+  ],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "terputuh",
+    "bantuang"
+   ]
+  }
+ },
+ {
+  "id": "R022",
+  "received_at": "2026-12-20T08:54:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S022",
+  "variety": "kelantan",
+  "text": "Kawe dok Pauh Limo, Machang. Aye tok tinggi sangat, paras lutut. 4 oghe. Nok mitok selimut nga baju keghing kalu ado.",
+  "standard_malay": "Kami di Pauh Lima, Machang. Air tidak tinggi sangat, paras lutut. 4 orang. Hendak minta selimut dan baju kering kalau ada.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Machang",
+   "place": "Kampung Pauh Lima",
+   "node_id": "KG-PAUHLIMA",
+   "landmark": null
+  },
+  "people_total": 4,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "blanket",
+   "clothing_pack"
+  ],
+  "quantities": {
+   "blanket": 4,
+   "clothing_pack": 4
+  },
+  "urgency": "low",
+  "life_threatening": false,
+  "urgency_reason": "Knee-deep water, comfort items only.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R028",
+   "R040",
+   "R049"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "Pauh Limo",
+    "keghing",
+    "kalu"
+   ]
+  }
+ },
+ {
+  "id": "R023",
+  "received_at": "2026-12-20T09:02:00+08:00",
+  "channel": "facebook",
+  "sender_id": "S023",
+  "variety": "standard",
+  "text": "Saya dari Kampung Bendang Kering, Rantau Panjang. Kami 10 orang dalam 2 keluarga. Air sudah paras dada di jalan utama, kereta tak boleh lalu. Perlu makanan kering, air dan susu bayi.",
+  "standard_malay": "Saya dari Kampung Bendang Kering, Rantau Panjang. Kami 10 orang dalam 2 keluarga. Air sudah paras dada di jalan utama, kereta tak boleh lalu. Perlu makanan kering, air dan susu bayi.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Pasir Mas",
+   "place": "Kampung Bendang Kering",
+   "node_id": "KG-BENDANGKERING",
+   "landmark": null
+  },
+  "people_total": 10,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 1,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack",
+   "water_5l",
+   "baby_milk"
+  ],
+  "quantities": {
+   "food_pack": 10,
+   "water_5l": 10,
+   "baby_milk": 1
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Two families with an infant, main road impassable.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R035"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": false,
+   "status": "not_needed",
+   "key_terms": []
+  }
+ },
+ {
+  "id": "R024",
+  "received_at": "2026-12-20T09:10:00+08:00",
+  "channel": "facebook",
+  "sender_id": "S024",
+  "variety": "kelantan",
+  "text": "Ghumoh Mak Som kat Padang Lembu, 6 oghe dale tu, tok dio tok leh jale. Doh lamo tokdok make.",
+  "standard_malay": "Rumah Mak Som di Padang Lembu, 6 orang di dalamnya, neneknya tidak boleh berjalan. Sudah lama tiada makanan.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Pasir Mas",
+   "place": "Kampung Padang Lembu",
+   "node_id": "KG-PADANGLEMBU",
+   "landmark": "rumah Mak Som"
+  },
+  "people_total": 6,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 1,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 1,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack"
+  ],
+  "quantities": {
+   "food_pack": 6
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Same family as R003/R011, reported by a neighbour.",
+  "duplicate_group": "D01",
+  "duplicate_role": "duplicate",
+  "hard_negative_of": [
+   "R012"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "dale",
+    "lamo",
+    "tokdok"
+   ]
+  }
+ },
+ {
+  "id": "R025",
+  "received_at": "2026-12-20T09:18:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S025",
+  "variety": "terengganu",
+  "text": "Aku kak PPS Gong Pasir jugok, nok royak tilang nga bantal dok cukup, ramai budok tido atah lantai.",
+  "standard_malay": "Saya di PPS Gong Pasir juga, hendak beritahu tilam dan bantal tidak cukup, ramai budak tidur atas lantai.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Kuala Terengganu",
+   "place": "Kampung Gong Pasir",
+   "node_id": "KG-GONGPASIR",
+   "landmark": "PPS Sekolah Kebangsaan Gong Pasir"
+  },
+  "people_total": 40,
+  "people_stated": false,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "sleeping_mat"
+  ],
+  "quantities": {
+   "sleeping_mat": 15
+  },
+  "urgency": "medium",
+  "life_threatening": false,
+  "urgency_reason": "Same relief centre as R004; adds a new need.",
+  "duplicate_group": "D09",
+  "duplicate_role": "update",
+  "hard_negative_of": [],
+  "ambiguities": [
+   "Head count taken from R004.",
+   "Number of mats not stated; set to 15."
+  ],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "royak",
+    "tilang",
+    "tido",
+    "atah"
+   ]
+  }
+ },
+ {
+  "id": "R026",
+  "received_at": "2026-12-20T09:26:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S026",
+  "variety": "kelantan",
+  "text": "Ambo nok royak, ghumoh sebeloh ambo ado ore OKU dok sore, kerusi roda. Aye naik doh paras pinggang. Kg Pulau Rambai.",
+  "standard_malay": "Saya hendak beritahu, rumah sebelah saya ada orang OKU tinggal seorang, berkerusi roda. Air sudah naik paras pinggang. Kg Pulau Rambai.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Kota Bharu",
+   "place": "Kampung Pulau Rambai",
+   "node_id": "KG-PULAURAMBAI",
+   "landmark": "rumah sebelah pengirim"
+  },
+  "people_total": 1,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 1,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "rescue_referral"
+  ],
+  "quantities": {},
+  "urgency": "critical",
+  "life_threatening": true,
+  "urgency_reason": "Wheelchair user alone, water waist-high.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R008"
+  ],
+  "ambiguities": [
+   "District not named; inferred from kampung."
+  ],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "royak",
+    "sore"
+   ]
+  }
+ },
+ {
+  "id": "R027",
+  "received_at": "2026-12-20T09:34:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S027",
+  "variety": "terengganu",
+  "text": "Kamik 6 oghang, rumoh kak Sura Lama dekak sekoloh. Ayer bersih dop ade, paip pong mati.",
+  "standard_malay": "Kami 6 orang, rumah di Sura Lama dekat sekolah. Air bersih tiada, paip pun mati.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Dungun",
+   "place": "Kampung Sura Lama",
+   "node_id": "KG-SURALAMA",
+   "landmark": "dekat sekolah"
+  },
+  "people_total": 6,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "water_5l"
+  ],
+  "quantities": {
+   "water_5l": 6
+  },
+  "urgency": "medium",
+  "life_threatening": false,
+  "urgency_reason": "No clean water.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R014",
+   "R031",
+   "R047"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "dekak",
+    "sekoloh",
+    "paip pong mati"
+   ]
+  }
+ },
+ {
+  "id": "R028",
+  "received_at": "2026-12-20T09:42:00+08:00",
+  "channel": "hotline_transcript",
+  "sender_id": "S028",
+  "variety": "standard",
+  "text": "Tolong, ibu saya pesakit dialisis di Kampung Pauh Lima, Machang. Dia sepatutnya buat dialisis semalam tapi jalan ke hospital ditutup air. Sekarang dia sesak nafas.",
+  "standard_malay": "Tolong, ibu saya pesakit dialisis di Kampung Pauh Lima, Machang. Dia sepatutnya buat dialisis semalam tapi jalan ke hospital ditutup air. Sekarang dia sesak nafas.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Machang",
+   "place": "Kampung Pauh Lima",
+   "node_id": "KG-PAUHLIMA",
+   "landmark": null
+  },
+  "people_total": 1,
+  "people_stated": false,
+  "vulnerable": {
+   "elderly": 1,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 1
+  },
+  "needs": [
+   "rescue_referral",
+   "special_medical"
+  ],
+  "quantities": {},
+  "urgency": "critical",
+  "life_threatening": true,
+  "urgency_reason": "Dialysis patient missed treatment, short of breath.",
+  "duplicate_group": "D07",
+  "duplicate_role": "canonical",
+  "hard_negative_of": [
+   "R022",
+   "R049"
+  ],
+  "ambiguities": [
+   "Household size not stated."
+  ],
+  "native_check": {
+   "needed": false,
+   "status": "not_needed",
+   "key_terms": []
+  }
+ },
+ {
+  "id": "R029",
+  "received_at": "2026-12-20T09:50:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S029",
+  "variety": "terengganu",
+  "text": "Rumoh aku kak hujung Tanjung Seri, tepi sungai. Kamik 3 beranok, dok leh kelua. Beras ade lagi sikit, tapi gas abih doh.",
+  "standard_malay": "Rumah saya di hujung Tanjung Seri, tepi sungai. Kami 3 beranak, tidak boleh keluar. Beras ada lagi sedikit, tetapi gas sudah habis.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Hulu Terengganu",
+   "place": "Kampung Tanjung Seri",
+   "node_id": "KG-TANJUNGSERI",
+   "landmark": "hujung kampung tepi sungai"
+  },
+  "people_total": 3,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 2,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack"
+  ],
+  "quantities": {
+   "food_pack": 3
+  },
+  "urgency": "medium",
+  "life_threatening": false,
+  "urgency_reason": "Has rice but no gas to cook; needs ready-to-eat food.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R013",
+   "R044"
+  ],
+  "ambiguities": [
+   "'3 beranok' read as 1 parent + 2 children."
+  ],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "beranok",
+    "dok leh",
+    "kelua"
+   ]
+  }
+ },
+ {
+  "id": "R030",
+  "received_at": "2026-12-20T09:58:00+08:00",
+  "channel": "sms",
+  "sender_id": "S030",
+  "variety": "standard",
+  "text": "Tolong hantar makanan ke rumah kami dekat masjid, air sudah naik. Ada 7 orang termasuk bayi.",
+  "standard_malay": "Tolong hantar makanan ke rumah kami dekat masjid, air sudah naik. Ada 7 orang termasuk bayi.",
+  "location": {
+   "state": null,
+   "district": null,
+   "place": null,
+   "node_id": null,
+   "landmark": "dekat masjid"
+  },
+  "people_total": 7,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 1,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack",
+   "baby_milk"
+  ],
+  "quantities": {
+   "food_pack": 7,
+   "baby_milk": 1
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Infant in household, but location unknown: needs a call back.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [],
+  "ambiguities": [
+   "No kampung or district: location cannot be resolved without asking."
+  ],
+  "native_check": {
+   "needed": false,
+   "status": "not_needed",
+   "key_terms": []
+  }
+ },
+ {
+  "id": "R031",
+  "received_at": "2026-12-20T10:06:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S031",
+  "variety": "terengganu",
+  "text": "Kakak aku kak Sura Lama, anok die 3 bulang, susu abih doh. Tulong hantar susu nga pampers.",
+  "standard_malay": "Kakak saya di Sura Lama, anaknya 3 bulan, susu sudah habis. Tolong hantar susu dan lampin pakai buang.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Dungun",
+   "place": "Kampung Sura Lama",
+   "node_id": "KG-SURALAMA",
+   "landmark": null
+  },
+  "people_total": 2,
+  "people_stated": false,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 1,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "baby_milk",
+   "diapers"
+  ],
+  "quantities": {
+   "baby_milk": 1,
+   "diapers": 1
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Same infant as R014, reported by a relative.",
+  "duplicate_group": "D04",
+  "duplicate_role": "duplicate",
+  "hard_negative_of": [
+   "R027",
+   "R047"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "anok die",
+    "bulang"
+   ]
+  }
+ },
+ {
+  "id": "R032",
+  "received_at": "2026-12-20T10:14:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S032",
+  "variety": "kelantan",
+  "text": "Ambo Pak Mat, Tok Sira. Kawe 2 laki bini jah, ore tuo. Aye paras lutut, buleh taha lagi, tapi ubak batuk tokdok.",
+  "standard_malay": "Saya Pak Mat, Tok Sira. Kami 2 suami isteri sahaja, orang tua. Air paras lutut, boleh tahan lagi, tetapi ubat batuk tiada.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Tumpat",
+   "place": "Kampung Tok Sira",
+   "node_id": "KG-TOKSIRA",
+   "landmark": null
+  },
+  "people_total": 2,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 2,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "medical_kit"
+  ],
+  "quantities": {
+   "medical_kit": 1
+  },
+  "urgency": "medium",
+  "life_threatening": false,
+  "urgency_reason": "Elderly couple coping, needs cough medicine.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R001",
+   "R042"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "laki bini",
+    "buleh taha",
+    "ubak batuk"
+   ]
+  }
+ },
+ {
+  "id": "R033",
+  "received_at": "2026-12-20T10:22:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S033",
+  "variety": "terengganu",
+  "text": "Asrama budok sekoloh kak Durian Mentega, 25 oghang pelajar nga 2 warden terkandah. Makang tinggal untuk sehari je.",
+  "standard_malay": "Asrama pelajar sekolah di Durian Mentega, 25 orang pelajar dan 2 warden terkandas. Makanan tinggal untuk sehari sahaja.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Kuala Terengganu",
+   "place": "Kampung Durian Mentega",
+   "node_id": "KG-DURIANMENTEGA",
+   "landmark": "asrama sekolah"
+  },
+  "people_total": 27,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 25,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack",
+   "water_5l"
+  ],
+  "quantities": {
+   "food_pack": 27,
+   "water_5l": 27
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "27 people including 25 students, one day of food left.",
+  "duplicate_group": "D08",
+  "duplicate_role": "canonical",
+  "hard_negative_of": [],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "terkandah",
+    "je"
+   ]
+  }
+ },
+ {
+  "id": "R034",
+  "received_at": "2026-12-20T10:30:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S034",
+  "variety": "kelantan",
+  "text": "Kawe 5 oghe kat Getah Merah. Aye doh masuk dapur. Mitok beghah, aye minum nga ubak demam utk budok.",
+  "standard_malay": "Kami 5 orang di Getah Merah. Air sudah masuk dapur. Minta beras, air minuman dan ubat demam untuk budak.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Tanah Merah",
+   "place": "Kampung Getah Merah",
+   "node_id": "KG-GETAHMERAH",
+   "landmark": null
+  },
+  "people_total": 5,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 1,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack",
+   "water_5l",
+   "medical_kit"
+  ],
+  "quantities": {
+   "food_pack": 5,
+   "water_5l": 5,
+   "medical_kit": 1
+  },
+  "urgency": "medium",
+  "life_threatening": false,
+  "urgency_reason": "Water in kitchen, child with fever (no danger signs stated).",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R009",
+   "R016"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "beghah",
+    "ubak demam"
+   ]
+  }
+ },
+ {
+  "id": "R035",
+  "received_at": "2026-12-20T10:38:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S035",
+  "variety": "kelantan",
+  "text": "Aye naik paras dado doh!! Kawe 4 oghe, anok duo kecik lagi. Ghumoh takdok tingkat ateh. Kg Bendang Keghing, Rantau Panjang. Tulong!!",
+  "standard_malay": "Air sudah naik paras dada!! Kami 4 orang, dua anak masih kecil. Rumah tiada tingkat atas. Kg Bendang Kering, Rantau Panjang. Tolong!!",
+  "location": {
+   "state": "Kelantan",
+   "district": "Pasir Mas",
+   "place": "Kampung Bendang Kering",
+   "node_id": "KG-BENDANGKERING",
+   "landmark": null
+  },
+  "people_total": 4,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 2,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "rescue_referral"
+  ],
+  "quantities": {},
+  "urgency": "critical",
+  "life_threatening": true,
+  "urgency_reason": "Chest-high water with two small children, no upper floor.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R023"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "dado",
+    "tingkat ateh",
+    "Keghing"
+   ]
+  }
+ },
+ {
+  "id": "R036",
+  "received_at": "2026-12-20T10:46:00+08:00",
+  "channel": "sms",
+  "sender_id": "S036",
+  "variety": "terengganu",
+  "text": "Pakcik aku duduk sorang kak Alur Lembah, dok jawab telefon dari pagi. Rumoh die rendoh. Risau sunggoh.",
+  "standard_malay": "Pakcik saya tinggal seorang di Alur Lembah, tidak menjawab telefon sejak pagi. Rumahnya rendah. Sangat risau.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Besut",
+   "place": "Kampung Alur Lembah",
+   "node_id": "KG-ALURLEMBAH",
+   "landmark": null
+  },
+  "people_total": 1,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 1,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "rescue_referral"
+  ],
+  "quantities": {},
+  "urgency": "critical",
+  "life_threatening": true,
+  "urgency_reason": "Elderly man alone in a low house, unreachable since morning: welfare check.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R006"
+  ],
+  "ambiguities": [
+   "Status unknown: treated as life-threatening until checked."
+  ],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "sorang",
+    "dok jawab",
+    "rendoh",
+    "sunggoh"
+   ]
+  }
+ },
+ {
+  "id": "R037",
+  "received_at": "2026-12-20T10:54:00+08:00",
+  "channel": "facebook",
+  "sender_id": "S037",
+  "variety": "terengganu",
+  "text": "Gong Kemuning belum ade sape sampai lagi. Lebih 30 oghang lapo. Budok-budok nangih nok makang.",
+  "standard_malay": "Belum ada sesiapa sampai ke Gong Kemuning lagi. Lebih 30 orang lapar. Budak-budak menangis hendak makan.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Besut",
+   "place": "Kampung Gong Kemuning",
+   "node_id": "KG-GONGKEMUNING",
+   "landmark": null
+  },
+  "people_total": 30,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack"
+  ],
+  "quantities": {
+   "food_pack": 30
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Same village as R021.",
+  "duplicate_group": "D06",
+  "duplicate_role": "duplicate",
+  "hard_negative_of": [
+   "R050"
+  ],
+  "ambiguities": [
+   "District not named."
+  ],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "sape",
+    "lapo",
+    "nangih"
+   ]
+  }
+ },
+ {
+  "id": "R038",
+  "received_at": "2026-12-20T11:02:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S038",
+  "variety": "standard",
+  "text": "Saya sukarelawan di Kuala Krai. Di PPS Dewan Orang Ramai Tebing Tinggi ada 55 mangsa, kekurangan selimut (perlu 30 helai) dan pek kebersihan.",
+  "standard_malay": "Saya sukarelawan di Kuala Krai. Di PPS Dewan Orang Ramai Tebing Tinggi ada 55 mangsa, kekurangan selimut (perlu 30 helai) dan pek kebersihan.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Kuala Krai",
+   "place": "Kampung Tebing Tinggi",
+   "node_id": "KG-TEBINGTINGGI",
+   "landmark": "PPS Dewan Orang Ramai Tebing Tinggi"
+  },
+  "people_total": 55,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "blanket",
+   "hygiene_kit"
+  ],
+  "quantities": {
+   "blanket": 30,
+   "hygiene_kit": 11
+  },
+  "urgency": "medium",
+  "life_threatening": false,
+  "urgency_reason": "Relief centre already sheltered; blankets and hygiene short.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R020"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": false,
+   "status": "not_needed",
+   "key_terms": []
+  }
+ },
+ {
+  "id": "R039",
+  "received_at": "2026-12-20T11:10:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S039",
+  "variety": "kelantan",
+  "text": "Kawe Kg Nipah Hulu tadi, 7 oghe. Loni aye doh masuk ghumoh paras pinggang. Ore tuo ado sore, tulong cepat sikit.",
+  "standard_malay": "Kami dari Kg Nipah Hulu tadi, 7 orang. Sekarang air sudah masuk rumah paras pinggang. Ada seorang orang tua, tolong cepat sedikit.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Pasir Puteh",
+   "place": "Kampung Nipah Hulu",
+   "node_id": "KG-NIPAHHULU",
+   "landmark": null
+  },
+  "people_total": 7,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 1,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack",
+   "water_5l",
+   "hygiene_kit"
+  ],
+  "quantities": {
+   "food_pack": 7,
+   "water_5l": 7,
+   "hygiene_kit": 2
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Update to R015: water now waist-high inside, elderly person. Raises the group's urgency.",
+  "duplicate_group": "D10",
+  "duplicate_role": "update",
+  "hard_negative_of": [],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "loni",
+    "sore"
+   ]
+  }
+ },
+ {
+  "id": "R040",
+  "received_at": "2026-12-20T11:18:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S040",
+  "variety": "kelantan",
+  "text": "Mak cik Nab kat Pauh Limo tu kena cuci daghoh, doh terlepah sekali. Dio sesak napah doh. Tulong bawok gi hospital.",
+  "standard_malay": "Mak cik Nab di Pauh Lima itu perlu cuci darah (dialisis), sudah terlepas sekali. Dia sudah sesak nafas. Tolong bawa ke hospital.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Machang",
+   "place": "Kampung Pauh Lima",
+   "node_id": "KG-PAUHLIMA",
+   "landmark": null
+  },
+  "people_total": 1,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 1,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 1
+  },
+  "needs": [
+   "rescue_referral",
+   "special_medical"
+  ],
+  "quantities": {},
+  "urgency": "critical",
+  "life_threatening": true,
+  "urgency_reason": "Same dialysis patient as R028, reported by a neighbour.",
+  "duplicate_group": "D07",
+  "duplicate_role": "duplicate",
+  "hard_negative_of": [
+   "R022",
+   "R049"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "cuci daghoh",
+    "terlepah",
+    "napah",
+    "bawok gi"
+   ]
+  }
+ },
+ {
+  "id": "R041",
+  "received_at": "2026-12-20T11:26:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S041",
+  "variety": "terengganu",
+  "text": "Aku nga bini kak Air Puteh Lama, rumoh tinggi sikit. Ok lagi, cume nok mintok ayer minung nga lilin.",
+  "standard_malay": "Saya dan isteri di Air Puteh Lama, rumah tinggi sedikit. Masih okey, cuma hendak minta air minuman dan lilin.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Kemaman",
+   "place": "Kampung Air Puteh Lama",
+   "node_id": "KG-AIRPUTEHLAMA",
+   "landmark": null
+  },
+  "people_total": 2,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "water_5l",
+   "candle_torch"
+  ],
+  "quantities": {
+   "water_5l": 2,
+   "candle_torch": 1
+  },
+  "urgency": "low",
+  "life_threatening": false,
+  "urgency_reason": "Coping; basic items only.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R018"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "cume",
+    "mintok"
+   ]
+  }
+ },
+ {
+  "id": "R042",
+  "received_at": "2026-12-20T11:34:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S042",
+  "variety": "mixed_english",
+  "text": "Urgent: group of 15 at Masjid Kg Tok Sira, Tumpat. Food ok tapi takde air minuman langsung. Ada 2 baby.",
+  "standard_malay": "Segera: 15 orang di Masjid Kg Tok Sira, Tumpat. Makanan ada tetapi tiada air minuman langsung. Ada 2 bayi.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Tumpat",
+   "place": "Kampung Tok Sira",
+   "node_id": "KG-TOKSIRA",
+   "landmark": "Masjid Kg Tok Sira"
+  },
+  "people_total": 15,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 2,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "water_5l"
+  ],
+  "quantities": {
+   "water_5l": 15
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "No drinking water for 15 people including 2 babies.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R001",
+   "R032"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": []
+  }
+ },
+ {
+  "id": "R043",
+  "received_at": "2026-12-20T11:42:00+08:00",
+  "channel": "hotline_transcript",
+  "sender_id": "S043",
+  "variety": "kelantan",
+  "text": "Mak ambo terlantar ateh katil, tok leh bangun. Aye doh sampai paras katil. Ambo sore tok larat angkat. Lubuk Tembus, Kuala Krai.",
+  "standard_malay": "Ibu saya terlantar di atas katil, tidak boleh bangun. Air sudah sampai paras katil. Saya seorang tidak larat mengangkat. Lubuk Tembus, Kuala Krai.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Kuala Krai",
+   "place": "Kampung Lubuk Tembus",
+   "node_id": "KG-LUBUKTEMBUS",
+   "landmark": null
+  },
+  "people_total": 2,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 1,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 1,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "rescue_referral"
+  ],
+  "quantities": {},
+  "urgency": "critical",
+  "life_threatening": true,
+  "urgency_reason": "Bedridden woman, water at bed level, one carer.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R002",
+   "R005"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "terlantar",
+    "tok larat"
+   ]
+  }
+ },
+ {
+  "id": "R044",
+  "received_at": "2026-12-20T11:50:00+08:00",
+  "channel": "sms",
+  "sender_id": "S044",
+  "variety": "terengganu",
+  "text": "Kamik dari Kampung Tanjung Seri jugok, kak balai raya. 22 oghang semue lening. Ubak demam nga ubak cirit-birit perlu.",
+  "standard_malay": "Kami dari Kampung Tanjung Seri juga, di balai raya. 22 orang semuanya sekarang. Perlukan ubat demam dan ubat cirit-birit.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Hulu Terengganu",
+   "place": "Kampung Tanjung Seri",
+   "node_id": "KG-TANJUNGSERI",
+   "landmark": "balai raya"
+  },
+  "people_total": 22,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "medical_kit"
+  ],
+  "quantities": {
+   "medical_kit": 3
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Update to R013: head count now 22, illness reported.",
+  "duplicate_group": "D11",
+  "duplicate_role": "update",
+  "hard_negative_of": [
+   "R029"
+  ],
+  "ambiguities": [
+   "Head count changed from '20 lebih' to 22; use 22."
+  ],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "semue",
+    "lening",
+    "cirit-birit"
+   ]
+  }
+ },
+ {
+  "id": "R045",
+  "received_at": "2026-12-20T11:58:00+08:00",
+  "channel": "sms",
+  "sender_id": "S045",
+  "variety": "standard",
+  "text": "Penghulu Mukim: Kampung Gong Kemuning, Besut terputus hubungan sejak pagi. Anggaran 32 penduduk. Keperluan segera: makanan, air minuman, lampin bayi.",
+  "standard_malay": "Penghulu Mukim: Kampung Gong Kemuning, Besut terputus hubungan sejak pagi. Anggaran 32 penduduk. Keperluan segera: makanan, air minuman, lampin bayi.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Besut",
+   "place": "Kampung Gong Kemuning",
+   "node_id": "KG-GONGKEMUNING",
+   "landmark": null
+  },
+  "people_total": 32,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 3,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack",
+   "water_5l",
+   "diapers"
+  ],
+  "quantities": {
+   "food_pack": 32,
+   "water_5l": 32,
+   "diapers": 3
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Same village as R021/R037, official count 32.",
+  "duplicate_group": "D06",
+  "duplicate_role": "duplicate",
+  "hard_negative_of": [
+   "R050"
+  ],
+  "ambiguities": [
+   "Count differs from R021 (30); use the official 32.",
+   "Number of babies not stated; assumed 3."
+  ],
+  "native_check": {
+   "needed": false,
+   "status": "not_needed",
+   "key_terms": []
+  }
+ },
+ {
+  "id": "R046",
+  "received_at": "2026-12-20T12:06:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S046",
+  "variety": "kelantan",
+  "text": "Ghumoh kawe tepi pantai Pantai Seri, ombok nga aye sungai naik serentok. 6 oghe, ado ore tuo nga budok. Make ado lagi tapi aye minum tokdok.",
+  "standard_malay": "Rumah kami tepi pantai di Pantai Seri, ombak dan air sungai naik serentak. 6 orang, ada orang tua dan budak. Makanan ada lagi tetapi air minuman tiada.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Bachok",
+   "place": "Kampung Pantai Seri",
+   "node_id": "KG-PANTAISERI",
+   "landmark": "tepi pantai"
+  },
+  "people_total": 6,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 1,
+   "infants": 0,
+   "children": 1,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "water_5l"
+  ],
+  "quantities": {
+   "water_5l": 6
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "No drinking water, elderly and child, sea and river rising together.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R017"
+  ],
+  "ambiguities": [],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "ombok",
+    "serentok"
+   ]
+  }
+ },
+ {
+  "id": "R047",
+  "received_at": "2026-12-20T12:14:00+08:00",
+  "channel": "facebook",
+  "sender_id": "S047",
+  "variety": "terengganu",
+  "text": "Tulong! Ade kereta tersangkut kak jambatang Sura Lama, ade oghang dalang! Ayer deras!",
+  "standard_malay": "Tolong! Ada kereta tersangkut di jambatan Sura Lama, ada orang di dalam! Air deras!",
+  "location": {
+   "state": "Terengganu",
+   "district": "Dungun",
+   "place": "Kampung Sura Lama",
+   "node_id": "KG-SURALAMA",
+   "landmark": "jambatan Sura Lama"
+  },
+  "people_total": 1,
+  "people_stated": false,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "rescue_referral"
+  ],
+  "quantities": {},
+  "urgency": "critical",
+  "life_threatening": true,
+  "urgency_reason": "Person trapped in car on bridge, strong current.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R014",
+   "R027",
+   "R031"
+  ],
+  "ambiguities": [
+   "Number of people in car unknown; minimum 1."
+  ],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "jambatang",
+    "dalang"
+   ]
+  }
+ },
+ {
+  "id": "R048",
+  "received_at": "2026-12-20T12:22:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S048",
+  "variety": "standard",
+  "text": "Saya warden asrama di Durian Mentega, Kuala Terengganu. 27 orang termasuk saya terkandas. Bekalan makanan cukup untuk hari ini sahaja. Mohon bantuan makanan dan air.",
+  "standard_malay": "Saya warden asrama di Durian Mentega, Kuala Terengganu. 27 orang termasuk saya terkandas. Bekalan makanan cukup untuk hari ini sahaja. Mohon bantuan makanan dan air.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Kuala Terengganu",
+   "place": "Kampung Durian Mentega",
+   "node_id": "KG-DURIANMENTEGA",
+   "landmark": "asrama sekolah"
+  },
+  "people_total": 27,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 25,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "food_pack",
+   "water_5l"
+  ],
+  "quantities": {
+   "food_pack": 27,
+   "water_5l": 27
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Same hostel as R033, reported by the warden.",
+  "duplicate_group": "D08",
+  "duplicate_role": "duplicate",
+  "hard_negative_of": [],
+  "ambiguities": [],
+  "native_check": {
+   "needed": false,
+   "status": "not_needed",
+   "key_terms": []
+  }
+ },
+ {
+  "id": "R049",
+  "received_at": "2026-12-20T12:30:00+08:00",
+  "channel": "sms",
+  "sender_id": "S049",
+  "variety": "standard",
+  "text": "Assalamualaikum, nak tanya bila bantuan akan sampai ke Kampung Pauh Lima? Rumah kami tak naik air tapi jalan keluar tenggelam. 3 orang.",
+  "standard_malay": "Assalamualaikum, nak tanya bila bantuan akan sampai ke Kampung Pauh Lima? Rumah kami tak naik air tapi jalan keluar tenggelam. 3 orang.",
+  "location": {
+   "state": "Kelantan",
+   "district": "Machang",
+   "place": "Kampung Pauh Lima",
+   "node_id": "KG-PAUHLIMA",
+   "landmark": null
+  },
+  "people_total": 3,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 0,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [],
+  "quantities": {},
+  "urgency": "low",
+  "life_threatening": false,
+  "urgency_reason": "Information request; house dry, no need stated.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R022",
+   "R028",
+   "R040"
+  ],
+  "ambiguities": [
+   "No explicit need; may want food later."
+  ],
+  "native_check": {
+   "needed": false,
+   "status": "not_needed",
+   "key_terms": []
+  }
+ },
+ {
+  "id": "R050",
+  "received_at": "2026-12-20T12:38:00+08:00",
+  "channel": "whatsapp",
+  "sender_id": "S050",
+  "variety": "kelantan",
+  "text": "Kawe ni oghe Kelate tapi dok Besut, Kg Gong Kemuning. Ghumoh kawe 4 oghe, nok susu budok nga lampin.",
+  "standard_malay": "Saya orang Kelantan tetapi tinggal di Besut, Kg Gong Kemuning. Rumah kami 4 orang, hendak susu budak dan lampin.",
+  "location": {
+   "state": "Terengganu",
+   "district": "Besut",
+   "place": "Kampung Gong Kemuning",
+   "node_id": "KG-GONGKEMUNING",
+   "landmark": null
+  },
+  "people_total": 4,
+  "people_stated": true,
+  "vulnerable": {
+   "elderly": 0,
+   "infants": 1,
+   "children": 0,
+   "pregnant": 0,
+   "disabled": 0,
+   "chronic_ill": 0
+  },
+  "needs": [
+   "baby_milk",
+   "diapers"
+  ],
+  "quantities": {
+   "baby_milk": 1,
+   "diapers": 1
+  },
+  "urgency": "high",
+  "life_threatening": false,
+  "urgency_reason": "Infant needs formula and diapers.",
+  "duplicate_group": null,
+  "duplicate_role": null,
+  "hard_negative_of": [
+   "R021",
+   "R037",
+   "R045"
+  ],
+  "ambiguities": [
+   "One household inside the D06 village: not a duplicate, but a village delivery may already cover it."
+  ],
+  "native_check": {
+   "needed": true,
+   "status": "pending",
+   "key_terms": [
+    "Kelate"
+   ]
+  }
+ }
+]

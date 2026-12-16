@@ -1,0 +1,583 @@
+{
+ "extraction": {
+  "all": {
+   "n": 50,
+   "place": 1,
+   "people": 1,
+   "needs": 0.84,
+   "urgency": 0.94,
+   "overall": 0.945
+  },
+  "dialect": {
+   "n": 38,
+   "place": 1,
+   "people": 1,
+   "needs": 0.8421052631578947,
+   "urgency": 0.9210526315789473,
+   "overall": 0.9407894736842105
+  },
+  "standard": {
+   "n": 10,
+   "place": 1,
+   "people": 1,
+   "needs": 0.9,
+   "urgency": 1,
+   "overall": 0.975
+  },
+  "mixed_english": {
+   "n": 2,
+   "place": 1,
+   "people": 1,
+   "needs": 0.5,
+   "urgency": 1,
+   "overall": 0.875
+  },
+  "rows": [
+   {
+    "id": "R001",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R002",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R003",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R004",
+    "variety": "standard",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R005",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R006",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": false,
+    "urgency": true
+   },
+   {
+    "id": "R007",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R008",
+    "variety": "mixed_english",
+    "place": true,
+    "people": true,
+    "needs": false,
+    "urgency": true
+   },
+   {
+    "id": "R009",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R010",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": false,
+    "urgency": true
+   },
+   {
+    "id": "R011",
+    "variety": "standard",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R012",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R013",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": false,
+    "urgency": true
+   },
+   {
+    "id": "R014",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R015",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": false
+   },
+   {
+    "id": "R016",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R017",
+    "variety": "standard",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R018",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": false,
+    "urgency": true
+   },
+   {
+    "id": "R019",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R020",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R021",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R022",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R023",
+    "variety": "standard",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R024",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R025",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R026",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R027",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": false
+   },
+   {
+    "id": "R028",
+    "variety": "standard",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R029",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R030",
+    "variety": "standard",
+    "place": true,
+    "people": true,
+    "needs": false,
+    "urgency": true
+   },
+   {
+    "id": "R031",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R032",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R033",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": false,
+    "urgency": true
+   },
+   {
+    "id": "R034",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": false
+   },
+   {
+    "id": "R035",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R036",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R037",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R038",
+    "variety": "standard",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R039",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": false,
+    "urgency": true
+   },
+   {
+    "id": "R040",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R041",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R042",
+    "variety": "mixed_english",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R043",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R044",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R045",
+    "variety": "standard",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R046",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R047",
+    "variety": "terengganu",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R048",
+    "variety": "standard",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R049",
+    "variety": "standard",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   },
+   {
+    "id": "R050",
+    "variety": "kelantan",
+    "place": true,
+    "people": true,
+    "needs": true,
+    "urgency": true
+   }
+  ]
+ },
+ "dup": {
+  "true_pairs": 15,
+  "caught": 15,
+  "recall": 1,
+  "predicted_pairs": 15,
+  "precision": 1,
+  "false_pairs": [],
+  "hard_negative_pairs": 31,
+  "hard_negatives_merged": [],
+  "missed": []
+ },
+ "life": {
+  "messages": 12,
+  "incidents": 9,
+  "ranked_low": [],
+  "worst_rank": 9,
+  "rows": [
+   {
+    "id": "R002",
+    "incident": "I02",
+    "urgency": "critical",
+    "rank": 6
+   },
+   {
+    "id": "R005",
+    "incident": "I02",
+    "urgency": "critical",
+    "rank": 6
+   },
+   {
+    "id": "R009",
+    "incident": "I08",
+    "urgency": "critical",
+    "rank": 1
+   },
+   {
+    "id": "R016",
+    "incident": "I08",
+    "urgency": "critical",
+    "rank": 1
+   },
+   {
+    "id": "R020",
+    "incident": "I16",
+    "urgency": "critical",
+    "rank": 8
+   },
+   {
+    "id": "R026",
+    "incident": "I20",
+    "urgency": "critical",
+    "rank": 3
+   },
+   {
+    "id": "R028",
+    "incident": "I22",
+    "urgency": "critical",
+    "rank": 4
+   },
+   {
+    "id": "R035",
+    "incident": "I28",
+    "urgency": "critical",
+    "rank": 5
+   },
+   {
+    "id": "R036",
+    "incident": "I29",
+    "urgency": "critical",
+    "rank": 7
+   },
+   {
+    "id": "R040",
+    "incident": "I22",
+    "urgency": "critical",
+    "rank": 4
+   },
+   {
+    "id": "R043",
+    "incident": "I33",
+    "urgency": "critical",
+    "rank": 2
+   },
+   {
+    "id": "R047",
+    "incident": "I35",
+    "urgency": "critical",
+    "rank": 9
+   }
+  ]
+ },
+ "cmp": {
+  "smart": {
+   "incidents_needing_delivery": 24,
+   "served": 15,
+   "urgent_total": 15,
+   "urgent_served": 12,
+   "weighted_avg_wait_min": 394,
+   "avg_urgent_wait_min": 322,
+   "vehicle_minutes": 1932,
+   "wasted_items_on_duplicates": 0,
+   "stops": 16
+  },
+  "fcfs": {
+   "incidents_needing_delivery": 24,
+   "served": 16,
+   "urgent_total": 15,
+   "urgent_served": 10,
+   "weighted_avg_wait_min": 505,
+   "avg_urgent_wait_min": 471,
+   "vehicle_minutes": 2152,
+   "wasted_items_on_duplicates": 22,
+   "stops": 21
+  }
+ },
+ "targets": [
+  {
+   "name": "Key details correct on dialect requests",
+   "target": "≥ 85%",
+   "value": 0.9407894736842105,
+   "pass": true,
+   "fmt": "pct"
+  },
+  {
+   "name": "Duplicates caught",
+   "target": "≥ 85%",
+   "value": 1,
+   "pass": true,
+   "fmt": "pct"
+  },
+  {
+   "name": "Life-threatening cases ranked low",
+   "target": "0",
+   "value": 0,
+   "pass": true,
+   "fmt": "int"
+  },
+  {
+   "name": "Weighted wait vs first come, first served",
+   "target": "shorter",
+   "value": "394 vs 505 min",
+   "pass": true,
+   "fmt": "text"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "bantubanjir",
+  "private": true,
+  "type": "module",
+  "description": "Flood relief planner for Kelantan and Terengganu dialect requests. Simulated data only.",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "evaluate": "node scripts/evaluate.mjs",
+    "run-llm": "node scripts/run_llm.mjs"
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "*"
+  }
+}
