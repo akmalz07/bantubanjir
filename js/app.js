@@ -396,6 +396,34 @@ const ex = $("#lg-example");
 for (const m of world0.messages) { const L = labels.find((l) => l.id === m.id); if (L.variety === "standard") continue; ex.insertAdjacentHTML("beforeend", `<option value="${m.id}">${m.id} (${L.variety.replace("_", " ")}): ${esc(m.text.slice(0, 70))}…</option>`); }
 ex.addEventListener("change", () => { const m = world0.messages.find((x) => x.id === ex.value); if (m) $("#lg-text").value = m.text; });
 let loghatCount = 0;
+
+// ---------- requests from NilaiRumah (house damage from photos) ----------
+// NilaiRumah puts the request in the link (?nr=base64url JSON). It is untrusted input: only known fields are read,
+// text is length-capped and everything shown goes through esc().
+const NR_LEVELS = { 0: "Terjejas / Affected", 1: "Rosak ringan / Minor", 2: "Rosak teruk / Major", 3: "Musnah / Destroyed" };
+let fromNR = null;
+function readNR() {
+  const raw = new URLSearchParams(location.search).get("nr");
+  if (!raw || raw.length > 4000) return null;
+  try {
+    const bin = atob(raw.replace(/-/g, "+").replace(/_/g, "/"));
+    const p = JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0))));
+    const level = Number(p.level);
+    if (p.v !== 1 || !(level in NR_LEVELS) || typeof p.text !== "string") return null;
+    return {
+      level, text: p.text.slice(0, 600), place: String(p.place || "").slice(0, 80),
+      waterline_cm: Number.isFinite(p.waterline_cm) ? Math.round(p.waterline_cm) : null,
+      confidence: ["high", "medium", "low"].includes(p.confidence) ? p.confidence : null,
+    };
+  } catch { return null; }
+}
+fromNR = readNR();
+if (fromNR) {
+  $("#lg-text").value = fromNR.text;
+  const box = $("#lg-from"); box.hidden = false;
+  box.innerHTML = `<strong>Request from NilaiRumah.</strong> A photo check rated this house <strong>${esc(NR_LEVELS[fromNR.level])}</strong>${fromNR.waterline_cm != null ? `, waterline about ${fromNR.waterline_cm} cm` : ""}${fromNR.confidence ? ` (${esc(fromNR.confidence)} confidence)` : ""}. Not yet checked by an officer. Press <em>Read it</em> to see where it lands in today's plan.`;
+}
+const nrApplies = (text) => fromNR && text === fromNR.text.trim();
 $("#lg-run").addEventListener("click", async () => {
   const text = $("#lg-text").value.trim();
   if (!text) { toast("Type or choose a message first"); return; }
@@ -419,7 +447,7 @@ $("#lg-run").addEventListener("click", async () => {
   let p2 = S.plan;
   if (!inInbox) {
     const w2 = clone(S.world);
-    w2.messages.push({ id, received_at: "2026-12-20T12:44:00+08:00", channel: "loghat_mode", sender_id: "you", text });
+    w2.messages.push({ id, received_at: "2026-12-20T12:44:00+08:00", channel: nrApplies(text) ? "nilairumah" : "loghat_mode", sender_id: "you", text });
     p2 = plan(w2, { ...S.exts, [id]: e }, { mode: "smart", emergencies: S.emergencies });
   }
   const inc = p2.incidents.find((i) => i.messages.some((m) => m.id === id));
@@ -436,6 +464,7 @@ $("#lg-run").addEventListener("click", async () => {
     ${e.dialect_terms.length ? `<div class="chips">${e.dialect_terms.map(([w, m]) => `<span class="chip">${esc(w)} → ${esc(m)}</span>`).join("")}</div>` : ""}
     <h3>Standard Malay</h3><div class="big-text">${esc(e.standard_malay)}</div>
     <h3>Extracted</h3>${extractionDl(e)}
+    ${nrApplies(text) ? `<h3>House damage</h3><p>${esc(NR_LEVELS[fromNR.level])}, from a NilaiRumah photo check. It does not change the ranking: relief goes by urgency and risk to life, and the damage level is passed on for the repair-aid claim.</p>` : ""}
     <h3>Where it lands in today's plan</h3><div class="landing">
       ${inInbox ? `<p>This is inbox message <strong>${id}</strong>, already in today's plan.</p>` : ""}
       ${others.length ? `<p><strong>Same incident as ${others.join(", ")}.</strong> They are merged, not served twice.${esc(whyMatch)}</p>` : inInbox ? "" : `<p><strong>New incident.</strong></p>`}
@@ -446,7 +475,7 @@ $("#lg-run").addEventListener("click", async () => {
     </div>
     ${inInbox ? "" : `<div class="row" style="margin-top:12px"><button class="primary" id="lg-add">Add to today's queue</button><span class="muted small">Adds it to the Plan tab for this visit only.</span></div>`}`;
   if (!inInbox) $("#lg-add").onclick = () => {
-    S.world.messages.push({ id, received_at: "2026-12-20T12:44:00+08:00", channel: "loghat_mode", sender_id: "you", text });
+    S.world.messages.push({ id, received_at: "2026-12-20T12:44:00+08:00", channel: nrApplies(text) ? "nilairumah" : "loghat_mode", sender_id: "you", text });
     S.exts[id] = e; replan(); renderAll(); showTab("plan"); toast(`${id} added and the plan rebuilt`);
   };
 });
@@ -506,6 +535,8 @@ $("#about").innerHTML = `
 <li><strong>Plan.</strong> Stock is given out in priority order from the nearest depot that has it. Each delivery then goes to whichever vehicle can get there soonest, given road flooding (panel vans need open roads; 4×4s and lorries can use shallow-flooded ones), capacity and shift end. Vehicles can load at any depot.</li>
 <li><strong>Approve.</strong> A person approves or holds each route and ticks off each referral. Only then can the plan be approved, and even then nothing is sent.</li>
 </ol>
+<h2>Requests from NilaiRumah</h2>
+<p><a href="https://akmalz07.github.io/nilairumah/">NilaiRumah</a> estimates how badly a flooded house is damaged from photos. Its result page can open BantuBanjir with a relief request already written in standard Malay, carried in the link itself. Loghat Mode reads it like any other message and shows the damage level beside it. The level does not change the ranking, which stays on urgency and risk to life.</p>
 <h2>Chaos Button</h2>
 <p>Throws one random problem at the plan: a road floods or closes, a vehicle breaks down, a depot loses stock, the spare van comes back, or a new message arrives (sometimes a duplicate, to show it being merged). The plan is rebuilt and the changes are listed. Routes that changed need approval again.</p>
 <h2>Limits</h2>
@@ -519,3 +550,4 @@ $("#about").innerHTML = `
 
 replan(); S.changed = new Set();
 renderAll();
+if (fromNR) showTab("loghat");
